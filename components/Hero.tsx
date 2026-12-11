@@ -13,7 +13,7 @@ const Hero: React.FC = () => {
         </p>
 
         <p className="inline-flex items-center gap-2 text-[11px] md:text-xs font-black uppercase tracking-[0.35em] text-tech-blue mb-8 md:mb-12">
-          <MapPin size={14} /> Tirunelveli · Tamil Nadu
+          <MapPin size={14} /> Based in Tirunelveli · Serving worldwide
         </p>
 
         <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[4.25rem] font-extrabold leading-[1.05] mb-6 md:mb-10 text-app-slate tracking-tighter max-w-5xl">
@@ -22,7 +22,7 @@ const Hero: React.FC = () => {
         </h1>
 
         <p className="text-base md:text-lg text-slate-500 max-w-2xl mb-8 md:mb-10 leading-relaxed font-medium">
-          Websites, apps, and owned products from Tirunelveli — built to attract customers, cut manual work, and grow sales.
+          Websites, apps, and owned products engineered in Tirunelveli (TVL) — delivered to clients across India and the world.
         </p>
 
         <div className="flex flex-row gap-3 sm:gap-6 items-center justify-center mb-12 md:mb-20 w-full sm:w-auto px-2 sm:px-0">

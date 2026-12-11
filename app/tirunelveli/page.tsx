@@ -14,23 +14,23 @@ import JsonLd from '@/components/JsonLd';
 export const metadata: Metadata = buildPageMetadata({
   title: 'Software Company in Tirunelveli | Dedic Infotech',
   description:
-    'Dedic Infotech is a Tirunelveli software company in Vadavoorpatti offering web development, mobile apps, custom software, SEO, and AI products for Tamil Nadu businesses.',
+    'Dedic Infotech is based in Tirunelveli (TVL) and builds websites, apps, custom software, and AI products for clients across India and the world.',
   path: '/tirunelveli',
   keywords: [
     ...DEFAULT_LOCAL_KEYWORDS,
     'best software company Tirunelveli',
-    'website designers Nellai',
-    'app development Palayamkottai',
+    'Tirunelveli IT company worldwide',
+    'remote software development India',
   ],
 });
 
 const services = [
-  'Website design & development for Tirunelveli shops and clinics',
+  'Website design & development for startups and businesses',
   'Custom software for billing, inventory, and operations',
   'Mobile apps for iOS and Android',
-  'SEO and lead-generation websites for Tamil Nadu brands',
-  'AI products: DSitesAI, DDesk, DFlow, Mugavaree',
-  'Cloud hosting, domain, and ongoing support',
+  'SEO and lead-generation websites',
+  'AI products: DSitesAI, DDesk, DFlow, Mugavaree, Book My Festive',
+  'Cloud hosting, domain, and ongoing support — remote or on-site',
 ];
 
 export default function TirunelveliPage() {
@@ -55,15 +55,14 @@ export default function TirunelveliPage() {
 
         <header className="max-w-4xl mb-16">
           <p className="text-tech-blue font-black text-[11px] uppercase tracking-[0.5em] mb-4">
-            Local technology partner
+            HQ in Tirunelveli · Clients worldwide
           </p>
           <h1 className="text-4xl md:text-6xl font-extrabold text-app-slate tracking-tighter leading-tight mb-6">
             Software company in Tirunelveli — Dedic Infotech
           </h1>
           <p className="text-lg text-slate-500 leading-relaxed font-medium">
-            Looking for a web, app, or custom software team near Nellai? Dedic Infotech builds digital
-            systems from {LOCAL.streetAddress}, Tirunelveli — for businesses that want leads, automation,
-            and products that ship.
+            We are located in Tirunelveli (TVL) at {LOCAL.streetAddress} — and we serve clients across
+            India and the world. Web, apps, custom software, and owned products that ship.
           </p>
         </header>
 
@@ -115,7 +114,7 @@ export default function TirunelveliPage() {
 
         <section className="mb-20">
           <h2 className="text-3xl md:text-4xl font-extrabold text-app-slate tracking-tighter mb-8">
-            What Tirunelveli businesses hire us for
+            What clients hire us for
           </h2>
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {services.map((item) => (
@@ -132,10 +131,10 @@ export default function TirunelveliPage() {
 
         <section className="mb-20">
           <h2 className="text-3xl md:text-4xl font-extrabold text-app-slate tracking-tighter mb-4">
-            Products built in Tirunelveli
+            Products built from Tirunelveli
           </h2>
           <p className="text-slate-500 mb-8 max-w-2xl">
-            Owned platforms from Dedic Infotech — proof we ship real products, not only client brochures.
+            Owned platforms engineered at our TVL HQ — used by teams beyond Tamil Nadu.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {PRODUCTS.slice(0, 6).map((product) => (

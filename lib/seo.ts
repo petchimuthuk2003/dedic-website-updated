@@ -96,7 +96,7 @@ export function organizationJsonLd() {
         '@type': 'ContactPoint',
         telephone: LOCAL.phoneE164,
         contactType: 'sales',
-        areaServed: 'IN',
+        areaServed: ['IN', 'Worldwide'],
         availableLanguage: ['en', 'ta'],
       },
     ],

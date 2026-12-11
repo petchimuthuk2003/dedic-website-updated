@@ -12,14 +12,14 @@ export default function LocalSeoSection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start">
           <div>
             <span className="text-tech-blue font-black text-[11px] uppercase tracking-[0.5em] block mb-4">
-              Tirunelveli · Tamil Nadu
+              HQ · Tirunelveli (TVL)
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold text-app-slate tracking-tighter leading-tight mb-5">
-              A software company rooted in Tirunelveli
+              Based in Tirunelveli. Serving the world.
             </h2>
             <p className="text-slate-500 text-base md:text-lg leading-relaxed font-medium mb-8">
-              Dedic Infotech builds digital products from Vadavoorpatti, Tirunelveli — serving local
-              businesses across Nellai, Tuticorin, Nagercoil, and Madurai, plus remote clients across India.
+              Dedic Infotech is headquartered in Vadavoorpatti, Tirunelveli — and we ship websites, apps,
+              and products to clients across India and worldwide through remote delivery.
             </p>
 
             <ul className="space-y-4 text-slate-600 font-medium mb-8">
@@ -68,7 +68,7 @@ export default function LocalSeoSection() {
           </div>
 
           <div className="space-y-4">
-            <h3 className="text-xl font-bold text-app-slate mb-2">Local questions we hear often</h3>
+            <h3 className="text-xl font-bold text-app-slate mb-2">Questions we hear often</h3>
             {LOCAL_FAQS.map((faq) => (
               <details
                 key={faq.question}

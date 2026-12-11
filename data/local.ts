@@ -1,7 +1,8 @@
 export const LOCAL = {
   brand: 'Dedic Infotech',
   legalName: 'DEDIC INFOTECH (OPC) PVT LTD',
-  tagline: 'Software company in Tirunelveli building products that generate revenue',
+  tagline:
+    'Tirunelveli-based software company building products that generate revenue for clients worldwide',
   phoneDisplay: '+91 8148376909',
   phoneE164: '+918148376909',
   email: 'business@dedicinfotech.com',
@@ -24,15 +25,8 @@ export const LOCAL = {
     'https://www.google.com/maps/search/?api=1&query=147A+West+Street+Vadavoorpatti+Tirunelveli+627152',
   openingHours: ['Mo-Sa 09:00-18:00'],
   priceRange: '₹₹',
-  areaServed: [
-    'Tirunelveli',
-    'Palayamkottai',
-    'Tuticorin',
-    'Nagercoil',
-    'Madurai',
-    'Tamil Nadu',
-    'India',
-  ],
+  /** HQ locality + markets we serve (schema areaServed) */
+  areaServed: ['Tirunelveli', 'India', 'Worldwide'],
   sameAs: [
     'https://www.linkedin.com/company/dedic-infotech/',
     'https://www.facebook.com/profile.php?id=61577554199109',
@@ -42,19 +36,19 @@ export const LOCAL = {
 
 export const LOCAL_FAQS = [
   {
-    question: 'Is Dedic Infotech a software company in Tirunelveli?',
+    question: 'Where is Dedic Infotech located?',
     answer:
-      'Yes. Dedic Infotech (OPC) Pvt Ltd is based in Vadavoorpatti, Tirunelveli, Tamil Nadu (627152). We build websites, mobile apps, custom software, and owned products like DSitesAI, DDesk, DFlow, Mugavaree, and Book My Festive.',
+      'Our office is in Vadavoorpatti, Tirunelveli (TVL), Tamil Nadu, India — 627152. We are a Tirunelveli software company that works with clients across India and worldwide.',
   },
   {
-    question: 'What services does Dedic Infotech offer locally in Tamil Nadu?',
+    question: 'Do you only work with Tirunelveli clients?',
     answer:
-      'We offer web development, mobile apps, UI/UX design, custom business software, cloud setup, SEO, and digital growth systems for shops, clinics, schools, startups, and enterprises across Tirunelveli and Tamil Nadu.',
+      'No. We are based in Tirunelveli, but we serve businesses across India and the world through remote delivery — websites, apps, custom software, and our products DSitesAI, DDesk, DFlow, Mugavaree, and Book My Festive.',
   },
   {
-    question: 'Do you work with clients outside Tirunelveli?',
+    question: 'What does Dedic Infotech build?',
     answer:
-      'Yes. We serve clients across Tamil Nadu and India, and also support remote/global projects — while staying rooted in Tirunelveli for local businesses that want a nearby technology partner.',
+      'Web development, mobile apps, UI/UX, custom business software, cloud setup, SEO, and AI-powered products for startups and enterprises — delivered from Tirunelveli to global clients.',
   },
   {
     question: 'How can I book a meeting with Dedic Infotech?',

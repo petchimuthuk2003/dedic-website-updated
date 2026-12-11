@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: '%s | Dedic Infotech',
   },
   description:
-    'Tirunelveli software company building DSitesAI, DDesk, DFlow, Mugavaree, Book My Festive, and custom web/mobile systems that help businesses generate revenue.',
+    'Based in Tirunelveli — Dedic Infotech builds DSitesAI, DDesk, DFlow, Mugavaree, Book My Festive, and custom web/mobile systems for clients worldwide.',
   keywords: [
     'Dedic Infotech',
     'software company Tirunelveli',
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Dedic Infotech | Software Company in Tirunelveli',
     description:
-      'Websites, apps, and owned products from Tirunelveli — built to attract customers and grow revenue.',
+      'Based in Tirunelveli. Websites, apps, and owned products for clients across India and the world.',
     url: 'https://dedicinfotech.com/',
     siteName: 'Dedic Infotech',
     type: 'website',
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Dedic Infotech | Software Company in Tirunelveli',
     description:
-      'Websites, apps, and owned products from Tirunelveli — built to attract customers and grow revenue.',
+      'Based in Tirunelveli. Websites, apps, and owned products for clients across India and the world.',
     images: ['/dedic-logo.png'],
   },
   icons: { icon: '/favicon.webp' },
