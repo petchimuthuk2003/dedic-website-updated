@@ -7,10 +7,17 @@ DB: Postgres `dedic_courses` on `127.0.0.1:5433`
 
 ## One-time
 
-1. DNS `A` record: `courses` → `187.127.191.185`
+1. **DNS (required for public HTTPS):** BigRock `A` record `courses` → `187.127.191.185`
 2. Create DB/user (already done on VPS if following agent setup)
 3. Copy `.env` from server template with `DATABASE_URL`, `SESSION_SECRET`, Razorpay keys
-4. Nginx site + Certbot for `courses.dedicinfotech.com`
+4. Nginx site + Certbot for `courses.dedicinfotech.com`:
+
+```bash
+sudo cp deploy/nginx/courses.dedicinfotech.com.conf /etc/nginx/sites-available/courses.dedicinfotech.com
+sudo ln -sfn /etc/nginx/sites-available/courses.dedicinfotech.com /etc/nginx/sites-enabled/courses.dedicinfotech.com
+sudo nginx -t && sudo systemctl reload nginx
+sudo certbot --nginx -d courses.dedicinfotech.com --non-interactive --agree-tos -m business@dedicinfotech.com --redirect
+```
 
 ## Release
 
