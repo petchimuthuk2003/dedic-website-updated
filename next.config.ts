@@ -15,12 +15,21 @@ const nextConfig: NextConfig = {
     ],
   },
   async redirects() {
+    const courses = 'https://courses.dedicinfotech.com';
     return [
       {
         source: '/portfolio',
         destination: '/products',
         permanent: true,
       },
+      { source: '/courses', destination: courses, permanent: true },
+      { source: '/courses/:path*', destination: `${courses}/courses/:path*`, permanent: true },
+      { source: '/login', destination: `${courses}/login`, permanent: true },
+      { source: '/signup', destination: `${courses}/signup`, permanent: true },
+      { source: '/dashboard', destination: `${courses}/dashboard`, permanent: true },
+      { source: '/checkout/:path*', destination: `${courses}/checkout/:path*`, permanent: true },
+      { source: '/play/:path*', destination: `${courses}/play/:path*`, permanent: true },
+      { source: '/certificate/:path*', destination: `${courses}/certificate/:path*`, permanent: true },
     ];
   },
 };
