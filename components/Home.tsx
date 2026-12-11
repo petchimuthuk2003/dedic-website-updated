@@ -6,6 +6,7 @@ import Services from './Services';
 import Testimonials from './Testimonials';
 import Process from './Process';
 import ProductsStrip from './ProductsStrip';
+import LocalSeoSection from './LocalSeoSection';
 import { TECH_STACK } from '../constants';
 
 const Home: React.FC = () => {
@@ -37,6 +38,8 @@ const Home: React.FC = () => {
             <Services />
 
             <ProductsStrip />
+
+            <LocalSeoSection />
 
             {/* Results / Social Proof Bar */}
             <section className="py-12 md:py-16 border-y border-slate-200 bg-white">

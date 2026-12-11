@@ -16,40 +16,49 @@ const plusJakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL('https://dedicinfotech.com'),
   title: {
-    default: 'Dedic Infotech | Enterprise Digital Solutions',
+    default: 'Dedic Infotech | Software Company in Tirunelveli',
     template: '%s | Dedic Infotech',
   },
   description:
-    'Dedic Infotech builds scalable digital products and services — DSitesAI, DDesk, DFlow, Mugavaree, and custom software that help businesses generate revenue.',
+    'Tirunelveli software company building DSitesAI, DDesk, DFlow, Mugavaree, Book My Festive, and custom web/mobile systems that help businesses generate revenue.',
   keywords: [
     'Dedic Infotech',
     'software company Tirunelveli',
+    'web development Tirunelveli',
+    'IT company Tamil Nadu',
     'AI website builder',
     'custom software India',
     'DSitesAI',
     'DDesk',
     'DFlow',
     'Mugavaree',
+    'Book My Festive',
   ],
   alternates: { canonical: 'https://dedicinfotech.com/' },
   openGraph: {
-    title: 'Dedic Infotech | Enterprise Digital Solutions',
+    title: 'Dedic Infotech | Software Company in Tirunelveli',
     description:
-      'Scalable digital products and services that help businesses attract, engage, and convert customers.',
+      'Websites, apps, and owned products from Tirunelveli — built to attract customers and grow revenue.',
     url: 'https://dedicinfotech.com/',
     siteName: 'Dedic Infotech',
     type: 'website',
     locale: 'en_IN',
-    images: [{ url: '/dedic-logo.png', alt: 'Dedic Infotech' }],
+    images: [{ url: '/dedic-logo.png', alt: 'Dedic Infotech Tirunelveli' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Dedic Infotech | Enterprise Digital Solutions',
+    title: 'Dedic Infotech | Software Company in Tirunelveli',
     description:
-      'Scalable digital products and services that help businesses attract, engage, and convert customers.',
+      'Websites, apps, and owned products from Tirunelveli — built to attract customers and grow revenue.',
     images: ['/dedic-logo.png'],
   },
   icons: { icon: '/favicon.webp' },
+  other: {
+    'geo.region': 'IN-TN',
+    'geo.placename': 'Tirunelveli',
+    'geo.position': '8.7139;77.7567',
+    ICBM: '8.7139, 77.7567',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -44,6 +44,7 @@ const Footer: React.FC = () => {
             <h4 className="text-[10px] md:text-xs font-black uppercase tracking-[0.4em] mb-6 md:mb-16 text-white">Pages</h4>
             <ul className="space-y-4 md:space-y-8 text-xs md:text-[13px] text-white/70 font-bold uppercase tracking-wider md:tracking-widest">
               <li><Link href="/products" className="hover:text-white transition-colors">Products</Link></li>
+              <li><Link href="/tirunelveli" className="hover:text-white transition-colors">Tirunelveli</Link></li>
               <li><Link href="/about" className="hover:text-white transition-colors">About Us</Link></li>
               <li><Link href="/services" className="hover:text-white transition-colors">Services</Link></li>
               {/* <li><Link href="/courses" className="hover:text-white transition-colors">Courses</Link></li> */}

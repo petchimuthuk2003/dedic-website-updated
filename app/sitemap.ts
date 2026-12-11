@@ -7,12 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/about',
     '/services',
     '/products',
-    '/courses',
-    '/courses/ui-ux-design',
-    '/courses/web-development',
-    '/courses/mobile-app-development',
-    '/courses/fullstack-development',
-    '/courses/python',
+    '/tirunelveli',
     '/technologies',
     '/contact',
     '/get-free-website-design',
@@ -26,8 +21,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...staticRoutes.map((path) => ({
       url: `${SITE_URL}${path || '/'}`,
       lastModified: now,
-      changeFrequency: path === '' || path === '/products' ? ('weekly' as const) : ('monthly' as const),
-      priority: path === '' ? 1 : path === '/products' ? 0.9 : 0.7,
+      changeFrequency:
+        path === '' || path === '/products' || path === '/tirunelveli'
+          ? ('weekly' as const)
+          : ('monthly' as const),
+      priority: path === '' ? 1 : path === '/products' || path === '/tirunelveli' ? 0.9 : 0.7,
     })),
     ...PRODUCTS.map((product) => ({
       url: `${SITE_URL}/products/${product.slug}`,

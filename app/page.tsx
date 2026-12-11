@@ -3,15 +3,17 @@ import Home from '@/components/Home';
 import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Dedic Infotech | Enterprise Digital Solutions',
+  title: 'Dedic Infotech | Software Company in Tirunelveli',
   description:
-    'We help businesses generate revenue with scalable digital products — DSitesAI, DDesk, DFlow, Mugavaree — plus custom web, mobile, and cloud solutions.',
+    'Dedic Infotech is a Tirunelveli software company building websites, apps, and products like DSitesAI, DDesk, DFlow, Mugavaree, and Book My Festive — systems that generate revenue.',
   path: '/',
   keywords: [
     'Dedic Infotech',
-    'enterprise digital solutions',
-    'custom software Tirunelveli',
+    'software company Tirunelveli',
+    'web development Tirunelveli',
+    'custom software Tamil Nadu',
     'AI products India',
+    'Book My Festive',
   ],
 });
 

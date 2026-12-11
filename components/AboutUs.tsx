@@ -63,13 +63,13 @@ const AboutUs: React.FC = () => {
                     <div className="container mx-auto max-w-7xl">
                         <div className="text-center space-y-8 max-w-4xl mx-auto">
                             <span className="text-tech-blue font-black text-[11px] uppercase tracking-[0.5em] block">
-                                Discover Our Story
+                                Tirunelveli · Founded 2025
                             </span>
                             <h1 className="text-6xl md:text-8xl font-extrabold text-app-slate tracking-tighter leading-[1.05]">
                                 About <span className="text-tech-blue">Dedic Infotech</span>
                             </h1>
                             <p className="text-slate-600 text-lg leading-relaxed font-medium max-w-2xl mx-auto">
-                                Pioneering the future of technology with dedication, innovation, and excellence
+                                A Tirunelveli software company building AI-powered products and custom digital systems that help businesses generate revenue.
                             </p>
                         </div>
                     </div>
@@ -85,15 +85,15 @@ const AboutUs: React.FC = () => {
                                         Who We Are
                                     </span>
                                     <h2 className="text-5xl md:text-7xl font-extrabold text-app-slate tracking-tighter leading-[1.05]">
-                                        Architects of Digital Excellence
+                                        Built in Tirunelveli. Shipped for growth.
                                     </h2>
                                 </div>
                                 <div className="space-y-6 text-slate-600 text-lg leading-relaxed font-medium">
                                     <p>
-                                        Dedic is a AI-driven software company that helps businesses grow and succeed in the digital world. Founded in 2025, we started as a small group of people who love building technology, and today we work as a trusted partner for businesses of all sizes.
+                                        Dedic Infotech is an AI-driven software company based in Vadavoorpatti, Tirunelveli. Founded in 2025, we started as a small team that loves shipping technology — and today we partner with shops, clinics, schools, startups, and enterprises across Tamil Nadu and India.
                                     </p>
                                     <p>
-                                        AI-driven thinking is at the heart of what we do. We create smart, scalable, and easy-to-use digital products by bringing together design, artificial intelligence, and engineering. Our focus is simple: solve real problems, deliver real value, and build experiences that users genuinely enjoy - designed to grow over time.
+                                        We build both client systems and owned products like DSitesAI, DDesk, DFlow, Mugavaree, and Book My Festive. Design, AI, and engineering stay close together so the result is simple: solve real problems, deliver measurable value, and create experiences people actually use.
                                     </p>
                                 </div>
                             </div>

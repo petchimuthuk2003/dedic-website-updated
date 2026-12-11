@@ -61,11 +61,11 @@ const ContactPage: React.FC = () => {
                 {/* Header */}
                 <div className="text-center mb-20 relative">
                     <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-tech-blue/10 rounded-full blur-[80px] -z-10"></div>
-                    <h1 className="text-5xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-app-slate to-tech-blue tracking-tighter mb-6 uppercase">
-                        Book a Free Strategy Call
+                    <h1 className="text-5xl md:text-7xl font-black text-transparent bg-clip-text bg-gradient-to-r from-app-slate to-tech-blue tracking-tighter mb-6">
+                        Contact Dedic Infotech
                     </h1>
                     <p className="text-xl text-slate-500 max-w-2xl mx-auto font-light leading-relaxed">
-                        Tell us about your business. We'll share tailored ideas on how to grow your leads and revenue — no commitment required.
+                        Tirunelveli office — book a free strategy call. Tell us about your business and we&apos;ll share ideas to grow leads and revenue.
                     </p>
                 </div>
 
@@ -85,12 +85,20 @@ const ContactPage: React.FC = () => {
                                         <MapPin size={24} />
                                     </div>
                                     <div>
-                                        <h4 className="font-bold text-app-slate mb-1">Our Location</h4>
+                                        <h4 className="font-bold text-app-slate mb-1">Tirunelveli Office</h4>
                                         <p className="text-slate-500 leading-relaxed">
                                             147A, West Street,<br />
                                             Vadavoorpatti, Tirunelveli,<br />
-                                            TN, India-627152
+                                            Tamil Nadu, India — 627152
                                         </p>
+                                        <a
+                                            href="https://www.google.com/maps/search/?api=1&query=147A+West+Street+Vadavoorpatti+Tirunelveli+627152"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="inline-block mt-2 text-sm font-bold text-tech-blue hover:text-blue-700"
+                                        >
+                                            Open in Google Maps
+                                        </a>
                                     </div>
                                 </div>
 
@@ -123,8 +131,8 @@ const ContactPage: React.FC = () => {
                         {/* Map Placeholder */}
                         <div className="h-64 w-full rounded-3xl overflow-hidden shadow-lg border border-slate-100 bg-slate-50 relative group">
                             <iframe
-                                title="Location Map"
-                                src="https://maps.google.com/maps?q=Dedic+Infotech+Vadavoorpatti&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                title="Dedic Infotech Tirunelveli office map"
+                                src="https://www.google.com/maps?q=147A+West+Street+Vadavoorpatti+Tirunelveli+627152&output=embed"
                                 className="w-full h-full border-0 grayscale group-hover:grayscale-0 transition-all duration-700 opacity-80 group-hover:opacity-100"
                                 loading="lazy"
                                 referrerPolicy="no-referrer-when-downgrade"
