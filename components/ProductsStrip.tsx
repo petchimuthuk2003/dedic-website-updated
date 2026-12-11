@@ -12,10 +12,11 @@ export default function ProductsStrip() {
               Our Products
             </span>
             <h2 className="text-3xl md:text-5xl font-extrabold text-app-slate tracking-tighter">
-              Platforms we build and ship
+              Platforms we own and ship
             </h2>
             <p className="text-slate-500 mt-4 font-medium leading-relaxed">
-              Dedic Infotech products — from AI delivery and social publishing to website building and creator introductions.
+              BookMyFestive, DFlow, DDesk, and DSitesAI — Dedic Infotech products, not client
+              projects.
             </p>
           </div>
           <Link

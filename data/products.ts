@@ -25,8 +25,16 @@ export type Product = {
   designs?: ProductDesign[];
 };
 
+export type ClientDeliverable = {
+  name: string;
+  description: string;
+  url: string;
+  image: string;
+};
+
 export const SITE_URL = 'https://dedicinfotech.com';
 
+/** Owned products and platforms by Dedic Infotech */
 export const PRODUCTS: Product[] = [
   {
     slug: 'bookmyfestive',
@@ -35,7 +43,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Festive event booking marketplace — get vendor quotes on WhatsApp and onboard suppliers digitally within minutes.',
     longDescription:
-      'BookMyFestive is a full-stack festive and wedding vendor booking platform built by Dedic Infotech. Couples and families discover trusted vendors across Tamil Nadu, request WhatsApp quotes fast, and vendors get a digital channel to win more bookings without heavy sales ops.',
+      'BookMyFestive is Dedic Infotech’s festive and wedding vendor booking platform. Couples and families discover trusted vendors across Tamil Nadu, request WhatsApp quotes fast, and vendors get a digital channel to win more bookings without heavy sales ops.',
     category: 'Marketplace',
     features: [
       'Vendor discovery for weddings and festive events',
@@ -51,132 +59,12 @@ export const PRODUCTS: Product[] = [
     ogImage: '/bookmyfestive.webp',
     seoTitle: 'BookMyFestive — Wedding Vendor Booking Platform | Dedic Infotech',
     seoDescription:
-      'BookMyFestive helps couples book trusted wedding and festive vendors in Tamil Nadu with fast WhatsApp quotes — built by Dedic Infotech.',
+      'BookMyFestive helps couples book trusted wedding and festive vendors in Tamil Nadu with fast WhatsApp quotes — a Dedic Infotech product.',
     keywords: [
       'BookMyFestive',
       'wedding vendor booking Tamil Nadu',
       'festive event marketplace',
       'WhatsApp vendor quotes',
-    ],
-  },
-  {
-    slug: 'customine',
-    name: 'Customine',
-    tagline: 'B2B inquiry-to-quote automation',
-    description:
-      'Custom B2B platform that streamlines client acquisition and reduces manual sales effort by automating the inquiry-to-quote flow.',
-    longDescription:
-      'Customine is a custom B2B solutions platform Dedic Infotech built to help teams win more inquiries with less manual sales work — from first contact to structured quotes.',
-    category: 'B2B Platform',
-    features: [
-      'Inquiry capture and qualification',
-      'Automated quote workflows',
-      'Reduced manual sales follow-up',
-      'Client-facing digital experience',
-      'Built for B2B acquisition teams',
-    ],
-    tech: ['React', 'Node.js', 'Cloud'],
-    ctaUrl: 'http://customine.in/',
-    ctaLabel: 'Open Customine',
-    image: '/customine.webp',
-    ogImage: '/customine.webp',
-    seoTitle: 'Customine — B2B Inquiry Platform | Dedic Infotech',
-    seoDescription:
-      'Customine is a B2B inquiry-to-quote platform built by Dedic Infotech to streamline client acquisition and cut manual sales effort.',
-    keywords: ['Customine', 'B2B quote software', 'inquiry automation', 'Dedic Infotech'],
-  },
-  {
-    slug: 'mugavaree',
-    name: 'Mugavaree',
-    tagline: 'Connect startups with creators',
-    description:
-      'Bilingual launch pad that introduces new tech products to the world — with creators who speak your customers’ language.',
-    longDescription:
-      'Mugavaree (also searched as Mugavari / முகவரி) is a Dedic Infotech initiative that connects tech startups with creators for product introductions, review videos, and launch briefs. Founders list products and briefs; approved creators publish introductions in Tamil and English.',
-    category: 'Marketplace',
-    features: [
-      'Google sign-in for founders and creators',
-      'Manual review before go-live',
-      'Collaboration requests and published review videos',
-      'Tamil + English first-class experience',
-      'Public startup and creator profiles',
-    ],
-    tech: ['Next.js', 'TypeScript', 'PostgreSQL', 'Prisma', 'next-intl'],
-    ctaUrl: 'https://mugavaree.com/en',
-    ctaLabel: 'Open Mugavaree',
-    image: '/products/mugavaree.svg',
-    ogImage: '/products/mugavaree.svg',
-    seoTitle: 'Mugavaree — Connect Startups with Creators | Dedic Infotech',
-    seoDescription:
-      'Mugavaree (Mugavari) connects tech startups with creators for Tamil and English product introductions, briefs, and review videos.',
-    keywords: [
-      'Mugavaree',
-      'Mugavari',
-      'startup creator platform',
-      'Tamil startup marketing',
-      'product launch creators',
-    ],
-  },
-  {
-    slug: 'beetle-techworks',
-    name: 'Beetle TechWorks',
-    tagline: 'Enterprise AI accelerators',
-    description:
-      'Production-ready AI and automation foundations that help enterprises move from manual operations to autonomous digital workflows.',
-    longDescription:
-      'Beetle TechWorks is an enterprise AI accelerator brand built with Dedic Infotech engineering. It packages strategy-to-implementation accelerators for autonomous operations, secure cloud patterns, and measurable business outcomes.',
-    category: 'Enterprise AI',
-    features: [
-      'Business-first AI implementations tied to KPIs',
-      'Fixed-scope accelerator packages',
-      'Enterprise-grade security and compliance patterns',
-      'Automation and intelligent digital solutions',
-      'Architecture partnership from strategy to delivery',
-    ],
-    tech: ['Next.js', 'TypeScript', 'Tailwind', 'Cloud AI'],
-    ctaUrl: 'https://beetletechworks.com',
-    ctaLabel: 'Visit Beetle TechWorks',
-    image: '/products/beetle-techworks.svg',
-    ogImage: '/products/beetle-techworks.svg',
-    seoTitle: 'Beetle TechWorks — Enterprise AI Accelerators | Dedic Infotech',
-    seoDescription:
-      'Beetle TechWorks delivers enterprise AI accelerators and autonomous-operations architectures built by Dedic Infotech.',
-    keywords: [
-      'Beetle TechWorks',
-      'enterprise AI',
-      'AI accelerators',
-      'automation architecture',
-    ],
-  },
-  {
-    slug: 'chettinad-creation',
-    name: 'Chettinad Creation',
-    tagline: 'Heritage jewelry commerce & ops',
-    description:
-      'Full e-commerce storefront and operations dashboard for Chettinad Creations — catalog, orders, shipping, and brand experience.',
-    longDescription:
-      'Chettinad Creation is a custom commerce platform Dedic Infotech built for a heritage jewelry brand: customer-facing storefront, admin dashboard, payments, shipping workflows, and content for policies and product storytelling.',
-    category: 'E-Commerce',
-    features: [
-      'Customer storefront with product catalog',
-      'Admin dashboard for inventory and orders',
-      'Shipping, returns, and policy workflows',
-      'Payment-ready checkout experience',
-      'Brand-aligned visual design',
-    ],
-    tech: ['React', 'AWS Amplify', 'AppSync', 'S3'],
-    ctaUrl: 'https://www.chettinadcreations.com',
-    ctaLabel: 'Visit Chettinad Creations',
-    image: '/products/chettinad-creation.svg',
-    ogImage: '/products/chettinad-creation.svg',
-    seoTitle: 'Chettinad Creation — Jewelry E-Commerce Platform | Dedic Infotech',
-    seoDescription:
-      'Custom e-commerce and operations platform Dedic Infotech built for Chettinad Creations — catalog, checkout, and admin workflows.',
-    keywords: [
-      'Chettinad Creations',
-      'jewelry ecommerce',
-      'custom ecommerce platform',
-      'Dedic Infotech portfolio',
     ],
   },
   {
@@ -337,6 +225,38 @@ export const PRODUCTS: Product[] = [
         image: '/products/dsitesai/my-school.svg',
       },
     ],
+  },
+];
+
+/** Client websites and platforms we delivered (not Dedic-owned products) */
+export const CLIENT_DELIVERABLES: ClientDeliverable[] = [
+  {
+    name: 'Customine',
+    description:
+      'B2B inquiry-to-quote platform we built for a client to streamline acquisition and cut manual sales effort.',
+    url: 'http://customine.in/',
+    image: '/customine.webp',
+  },
+  {
+    name: 'Mugavaree',
+    description:
+      'Bilingual creator–startup launch platform we engineered for product introductions in Tamil and English.',
+    url: 'https://mugavaree.com/en',
+    image: '/products/mugavaree.svg',
+  },
+  {
+    name: 'Beetle TechWorks',
+    description:
+      'Enterprise AI accelerator site and delivery foundations we built for an AI consulting brand.',
+    url: 'https://beetletechworks.com',
+    image: '/products/beetle-techworks.svg',
+  },
+  {
+    name: 'Chettinad Creation',
+    description:
+      'Heritage jewelry e-commerce storefront and operations dashboard delivered for the brand.',
+    url: 'https://www.chettinadcreations.com',
+    image: '/products/chettinad-creation.svg',
   },
 ];
 

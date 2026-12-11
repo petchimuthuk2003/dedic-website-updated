@@ -1,22 +1,21 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
-import { PRODUCTS } from '@/data/products';
+import { ArrowUpRight, ExternalLink } from 'lucide-react';
+import { CLIENT_DELIVERABLES, PRODUCTS } from '@/data/products';
 import { buildPageMetadata, breadcrumbJsonLd } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Products — Mugavaree, DDesk, DFlow, DSitesAI & More',
+  title: 'Products — BookMyFestive, DFlow, DDesk & DSitesAI',
   description:
-    'Explore Dedic Infotech products: Mugavaree, Beetle TechWorks, Chettinad Creation, DDesk, DFlow, and DSitesAI.',
+    'Dedic Infotech owned products: BookMyFestive, DFlow, DDesk, and DSitesAI — plus selected client websites we delivered.',
   path: '/products',
   keywords: [
     'Dedic Infotech products',
-    'DSitesAI',
-    'DDesk',
+    'BookMyFestive',
     'DFlow',
-    'Mugavaree',
-    'Beetle TechWorks',
+    'DDesk',
+    'DSitesAI',
   ],
 });
 
@@ -39,7 +38,8 @@ export default function ProductsPage() {
             What we build
           </h1>
           <p className="text-xl text-slate-500 max-w-2xl mx-auto font-light leading-relaxed">
-            Owned products and platforms engineered by Dedic Infotech — not just client work.
+            Our products — BookMyFestive, DFlow, DDesk, and DSitesAI — engineered and owned by Dedic
+            Infotech.
           </p>
         </div>
 
@@ -75,6 +75,55 @@ export default function ProductsPage() {
             </Link>
           ))}
         </div>
+
+        <section className="mt-24">
+          <div className="text-center mb-12">
+            <p className="text-tech-blue font-black text-[11px] uppercase tracking-[0.5em] mb-4">
+              Client work
+            </p>
+            <h2 className="text-3xl md:text-5xl font-extrabold text-app-slate tracking-tighter mb-4">
+              Websites we delivered
+            </h2>
+            <p className="text-lg text-slate-500 max-w-2xl mx-auto font-light leading-relaxed">
+              Selected platforms and sites we built for clients — not Dedic-owned products.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {CLIENT_DELIVERABLES.map((item) => (
+              <a
+                key={item.name}
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative bg-white rounded-3xl p-4 transition-all duration-500 hover:shadow-2xl hover:shadow-tech-blue/10 border border-slate-100 hover:border-tech-blue/30 overflow-hidden flex flex-col"
+              >
+                <div className="relative h-52 w-full rounded-2xl overflow-hidden mb-6 bg-slate-100">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={item.image}
+                    alt={item.name}
+                    className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-700"
+                  />
+                </div>
+                <div className="px-2 pb-2">
+                  <p className="text-[11px] font-black uppercase tracking-[0.3em] text-slate-400 mb-2">
+                    Client delivery
+                  </p>
+                  <div className="flex justify-between items-start mb-3 gap-4">
+                    <h3 className="text-2xl font-bold text-app-slate leading-tight group-hover:text-tech-blue transition-colors">
+                      {item.name}
+                    </h3>
+                    <span className="p-2 rounded-full bg-slate-50 text-slate-400 group-hover:bg-tech-blue group-hover:text-white transition-all duration-300 shrink-0">
+                      <ExternalLink size={18} />
+                    </span>
+                  </div>
+                  <p className="text-slate-500 text-sm leading-relaxed">{item.description}</p>
+                </div>
+              </a>
+            ))}
+          </div>
+        </section>
       </div>
     </main>
   );

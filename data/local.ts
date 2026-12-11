@@ -43,7 +43,7 @@ export const LOCAL_FAQS = [
   {
     question: 'Do you only work with Tirunelveli clients?',
     answer:
-      'No. We are based in Tirunelveli, but we serve businesses across India and the world through remote delivery — websites, apps, custom software, and our products DSitesAI, DDesk, DFlow, Mugavaree, and BookMyFestive.',
+      'No. We are based in Tirunelveli, but we serve businesses across India and the world through remote delivery — websites, apps, custom software, and our products BookMyFestive, DFlow, DDesk, and DSitesAI.',
   },
   {
     question: 'What does Dedic Infotech build?',

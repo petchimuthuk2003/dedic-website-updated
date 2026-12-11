@@ -177,9 +177,8 @@ export const DEFAULT_LOCAL_KEYWORDS = [
   'IT company Vadavoorpatti',
   'custom software Tirunelveli',
   'AI website builder India',
-  'DSitesAI',
-  'DDesk',
-  'DFlow',
-  'Mugavaree',
   'BookMyFestive',
+  'DFlow',
+  'DDesk',
+  'DSitesAI',
 ];
