@@ -20,8 +20,15 @@ export async function POST(req: Request) {
 
     const email = parsed.data.email.toLowerCase().trim();
     const user = await findUserByEmail(email);
-    if (!user || !(await verifyPassword(parsed.data.password, user.passwordHash))) {
-      return NextResponse.json({ error: 'Invalid email or password' }, { status: 401 });
+    if (!user?.passwordHash || !(await verifyPassword(parsed.data.password, user.passwordHash))) {
+      return NextResponse.json(
+        {
+          error: user?.googleId
+            ? 'This account uses Google sign-in. Continue with Google.'
+            : 'Invalid email or password',
+        },
+        { status: 401 }
+      );
     }
 
     if (parsed.data.demo) {

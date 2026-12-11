@@ -1,21 +1,36 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { Suspense, useEffect, useState } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
+import GoogleSignInButton from '@/components/GoogleSignInButton';
 
 const DEMO_EMAIL = process.env.NEXT_PUBLIC_DEMO_EMAIL || 'demo@dedic.in';
 const DEMO_PASSWORD = 'Demo@1234';
 
-export default function LoginPage() {
+const ERROR_MESSAGES: Record<string, string> = {
+  google_not_configured: 'Google sign-in is not configured yet.',
+  invalid_oauth_state: 'Google sign-in expired. Please try again.',
+  google_failed: 'Google sign-in failed. Please try again.',
+  email_not_verified: 'Verify your Google email, then try again.',
+  access_denied: 'Google sign-in was cancelled.',
+};
+
+function LoginForm() {
   const { user, loading, signInWithEmail } = useAuth();
   const router = useRouter();
+  const searchParams = useSearchParams();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
+
+  useEffect(() => {
+    const q = searchParams.get('error');
+    if (q) setError(ERROR_MESSAGES[q] || 'Sign-in failed. Please try again.');
+  }, [searchParams]);
 
   useEffect(() => {
     if (!loading && user) router.replace('/dashboard');
@@ -55,6 +70,14 @@ export default function LoginPage() {
         <p className="text-slate-500 mb-8">Sign in to access your courses.</p>
 
         <div className="glass-panel py-8 px-6 rounded-[2rem] bg-white/60">
+          <GoogleSignInButton next="/dashboard" />
+
+          <div className="my-6 flex items-center gap-3">
+            <div className="h-px flex-1 bg-slate-200" />
+            <span className="text-xs font-bold uppercase tracking-widest text-slate-400">or</span>
+            <div className="h-px flex-1 bg-slate-200" />
+          </div>
+
           <form onSubmit={handleLogin} className="space-y-4">
             <input
               type="email"
@@ -100,5 +123,13 @@ export default function LoginPage() {
         </div>
       </div>
     </main>
+  );
+}
+
+export default function LoginPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen" />}>
+      <LoginForm />
+    </Suspense>
   );
 }

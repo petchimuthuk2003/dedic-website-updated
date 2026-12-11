@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
+import GoogleSignInButton from '@/components/GoogleSignInButton';
 
 export default function SignupPage() {
   const { user, loading, signUp } = useAuth();
@@ -44,6 +45,14 @@ export default function SignupPage() {
         <p className="text-slate-500 mb-8">Start your learning journey with Dedic Courses.</p>
 
         <div className="glass-panel py-8 px-6 rounded-[2rem] bg-white/60">
+          <GoogleSignInButton next="/dashboard" label="Sign up with Google" />
+
+          <div className="my-6 flex items-center gap-3">
+            <div className="h-px flex-1 bg-slate-200" />
+            <span className="text-xs font-bold uppercase tracking-widest text-slate-400">or</span>
+            <div className="h-px flex-1 bg-slate-200" />
+          </div>
+
           <form onSubmit={handleSubmit} className="space-y-4">
             <input
               type="text"
