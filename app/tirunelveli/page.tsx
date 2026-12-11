@@ -29,7 +29,7 @@ const services = [
   'Custom software for billing, inventory, and operations',
   'Mobile apps for iOS and Android',
   'SEO and lead-generation websites',
-  'AI products: DSitesAI, DDesk, DFlow, Mugavaree, Book My Festive',
+  'AI products: DSitesAI, DDesk, DFlow, Mugavaree, BookMyFestive',
   'Cloud hosting, domain, and ongoing support — remote or on-site',
 ];
 

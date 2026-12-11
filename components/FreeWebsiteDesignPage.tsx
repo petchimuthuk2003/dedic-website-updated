@@ -7,7 +7,7 @@ const WHATSAPP_NUMBER = '919876543210'; // Replace with actual WhatsApp number
 
 const portfolioItems = [
     {
-        title: 'Book My Festive',
+        title: 'BookMyFestive',
         description: 'Festive event booking platform — increased bookings by 3x',
         image: '/bookmyfestive.webp',
         link: 'https://bookmyfestive.com/',

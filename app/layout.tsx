@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: '%s | Dedic Infotech',
   },
   description:
-    'Based in Tirunelveli — Dedic Infotech builds DSitesAI, DDesk, DFlow, Mugavaree, Book My Festive, and custom web/mobile systems for clients worldwide.',
+    'Based in Tirunelveli — Dedic Infotech builds DSitesAI, DDesk, DFlow, Mugavaree, BookMyFestive, and custom web/mobile systems for clients worldwide.',
   keywords: [
     'Dedic Infotech',
     'software company Tirunelveli',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     'DDesk',
     'DFlow',
     'Mugavaree',
-    'Book My Festive',
+    'BookMyFestive',
   ],
   alternates: { canonical: 'https://dedicinfotech.com/' },
   openGraph: {

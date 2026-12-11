@@ -5,7 +5,7 @@ import { ArrowUpRight, ExternalLink } from 'lucide-react';
 const PortfolioPage: React.FC = () => {
     const portfolioItems = [
         {
-            title: "Book My Festive",
+            title: "BookMyFestive",
             description: "A full-stack festive event booking platform — helped the client launch a new revenue channel and onboard vendors digitally within weeks.",
             link: "https://bookmyfestive.com/",
             image: "/bookmyfestive.webp",

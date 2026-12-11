@@ -30,12 +30,12 @@ export const SITE_URL = 'https://dedicinfotech.com';
 export const PRODUCTS: Product[] = [
   {
     slug: 'bookmyfestive',
-    name: 'Book My Festive',
+    name: 'BookMyFestive',
     tagline: 'Book trusted wedding vendors in Tamil Nadu',
     description:
       'Festive event booking marketplace — get vendor quotes on WhatsApp and onboard suppliers digitally within minutes.',
     longDescription:
-      'Book My Festive is a full-stack festive and wedding vendor booking platform built by Dedic Infotech. Couples and families discover trusted vendors across Tamil Nadu, request WhatsApp quotes fast, and vendors get a digital channel to win more bookings without heavy sales ops.',
+      'BookMyFestive is a full-stack festive and wedding vendor booking platform built by Dedic Infotech. Couples and families discover trusted vendors across Tamil Nadu, request WhatsApp quotes fast, and vendors get a digital channel to win more bookings without heavy sales ops.',
     category: 'Marketplace',
     features: [
       'Vendor discovery for weddings and festive events',
@@ -46,18 +46,44 @@ export const PRODUCTS: Product[] = [
     ],
     tech: ['React', 'Node.js', 'SQL', 'WhatsApp integrations'],
     ctaUrl: 'https://bookmyfestive.com/',
-    ctaLabel: 'Open Book My Festive',
+    ctaLabel: 'Open BookMyFestive',
     image: '/bookmyfestive.webp',
     ogImage: '/bookmyfestive.webp',
-    seoTitle: 'Book My Festive — Wedding Vendor Booking Platform | Dedic Infotech',
+    seoTitle: 'BookMyFestive — Wedding Vendor Booking Platform | Dedic Infotech',
     seoDescription:
-      'Book My Festive helps couples book trusted wedding and festive vendors in Tamil Nadu with fast WhatsApp quotes — built by Dedic Infotech.',
+      'BookMyFestive helps couples book trusted wedding and festive vendors in Tamil Nadu with fast WhatsApp quotes — built by Dedic Infotech.',
     keywords: [
-      'Book My Festive',
+      'BookMyFestive',
       'wedding vendor booking Tamil Nadu',
       'festive event marketplace',
       'WhatsApp vendor quotes',
     ],
+  },
+  {
+    slug: 'customine',
+    name: 'Customine',
+    tagline: 'B2B inquiry-to-quote automation',
+    description:
+      'Custom B2B platform that streamlines client acquisition and reduces manual sales effort by automating the inquiry-to-quote flow.',
+    longDescription:
+      'Customine is a custom B2B solutions platform Dedic Infotech built to help teams win more inquiries with less manual sales work — from first contact to structured quotes.',
+    category: 'B2B Platform',
+    features: [
+      'Inquiry capture and qualification',
+      'Automated quote workflows',
+      'Reduced manual sales follow-up',
+      'Client-facing digital experience',
+      'Built for B2B acquisition teams',
+    ],
+    tech: ['React', 'Node.js', 'Cloud'],
+    ctaUrl: 'http://customine.in/',
+    ctaLabel: 'Open Customine',
+    image: '/customine.webp',
+    ogImage: '/customine.webp',
+    seoTitle: 'Customine — B2B Inquiry Platform | Dedic Infotech',
+    seoDescription:
+      'Customine is a B2B inquiry-to-quote platform built by Dedic Infotech to streamline client acquisition and cut manual sales effort.',
+    keywords: ['Customine', 'B2B quote software', 'inquiry automation', 'Dedic Infotech'],
   },
   {
     slug: 'mugavaree',

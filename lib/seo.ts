@@ -181,5 +181,5 @@ export const DEFAULT_LOCAL_KEYWORDS = [
   'DDesk',
   'DFlow',
   'Mugavaree',
-  'Book My Festive',
+  'BookMyFestive',
 ];

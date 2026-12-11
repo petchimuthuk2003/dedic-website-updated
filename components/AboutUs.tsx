@@ -93,7 +93,7 @@ const AboutUs: React.FC = () => {
                                         Dedic Infotech is an AI-driven software company headquartered in Vadavoorpatti, Tirunelveli (TVL). Founded in 2025, we started as a small team that loves shipping technology — and today we partner with startups and enterprises across India and the world.
                                     </p>
                                     <p>
-                                        We build both client systems and owned products like DSitesAI, DDesk, DFlow, Mugavaree, and Book My Festive. Design, AI, and engineering stay close together so the result is simple: solve real problems, deliver measurable value, and create experiences people actually use.
+                                        We build both client systems and owned products like DSitesAI, DDesk, DFlow, Mugavaree, and BookMyFestive. Design, AI, and engineering stay close together so the result is simple: solve real problems, deliver measurable value, and create experiences people actually use.
                                     </p>
                                 </div>
                             </div>
