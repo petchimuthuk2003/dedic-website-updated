@@ -1,10 +1,11 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { ArrowRight, CheckCircle2, Shield, Zap, Brain, Heart } from 'lucide-react';
 import Hero from './Hero';
 import Services from './Services';
 import Testimonials from './Testimonials';
 import Process from './Process';
+import ProductsStrip from './ProductsStrip';
 import { TECH_STACK } from '../constants';
 
 const Home: React.FC = () => {
@@ -34,6 +35,8 @@ const Home: React.FC = () => {
             </section>
 
             <Services />
+
+            <ProductsStrip />
 
             {/* Results / Social Proof Bar */}
             <section className="py-12 md:py-16 border-y border-slate-200 bg-white">
@@ -103,7 +106,7 @@ const Home: React.FC = () => {
                         <div className="relative order-first lg:order-none mb-8 md:mb-12 lg:mb-0">
                             <div className="relative z-10 animate-float">
                                 <img
-                                    src="/Public/man-image.png"
+                                    src="/man-image.png"
                                     alt="Why Dedic"
                                     className="w-full max-w-sm mx-auto object-contain drop-shadow-2xl"
                                 />
@@ -158,10 +161,10 @@ const Home: React.FC = () => {
                                 Stop leaving revenue on the table. Let's build a digital system that works for your business 24/7.
                             </p>
                             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center pt-2">
-                                <Link to="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-2xl shadow-tech-blue/30 text-sm uppercase tracking-widest group flex items-center justify-center">
+                                <Link href="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-2xl shadow-tech-blue/30 text-sm uppercase tracking-widest group flex items-center justify-center">
                                     Book a Free Strategy Call <ArrowRight className="inline ml-2 group-hover:translate-x-2 transition-transform" />
                                 </Link>
-                                <Link to="/portfolio" className="px-10 py-5 bg-white border border-slate-200 text-app-slate hover:bg-slate-50 font-black rounded-2xl transition-all text-sm uppercase tracking-widest flex items-center justify-center">
+                                <Link href="/products" className="px-10 py-5 bg-white border border-slate-200 text-app-slate hover:bg-slate-50 font-black rounded-2xl transition-all text-sm uppercase tracking-widest flex items-center justify-center">
                                     View Case Studies
                                 </Link>
                             </div>

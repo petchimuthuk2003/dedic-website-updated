@@ -1,12 +1,14 @@
+'use client';
+
 
 import React, { useState } from 'react';
 import { PROCESS_STEPS } from '../constants';
 
 const processImages: Record<string, string> = {
-  '01': '/Public/our-methodology/strategy-image.webp',
-  '02': '/Public/our-methodology/design-image.webp',
-  '03': '/Public/our-methodology/develop-image.webp',
-  '04': '/Public/our-methodology/deploy-image.webp'
+  '01': '/our-methodology/strategy-image.webp',
+  '02': '/our-methodology/design-image.webp',
+  '03': '/our-methodology/develop-image.webp',
+  '04': '/our-methodology/deploy-image.webp'
 };
 
 const Process: React.FC = () => {

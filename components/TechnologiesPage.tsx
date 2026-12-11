@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { TECH_STACK } from '../constants';
 
@@ -121,7 +121,7 @@ const TechnologiesPage: React.FC = () => {
                                     We are flexible and can adapt to your preferred technologies. Let's discuss your requirements.
                                 </p>
                                 <div className="flex flex-col sm:flex-row gap-6 justify-center items-center pt-2">
-                                    <Link to="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-2xl shadow-tech-blue/30 text-sm uppercase tracking-widest group flex items-center justify-center">
+                                    <Link href="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-2xl shadow-tech-blue/30 text-sm uppercase tracking-widest group flex items-center justify-center">
                                         Contact Us Today <ArrowRight className="inline ml-2 group-hover:translate-x-2 transition-transform" />
                                     </Link>
                                 </div>

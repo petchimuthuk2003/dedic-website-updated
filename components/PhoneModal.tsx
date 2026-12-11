@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useState } from 'react';
 import { Smartphone } from 'lucide-react';
 import { supabase } from '../lib/supabase';

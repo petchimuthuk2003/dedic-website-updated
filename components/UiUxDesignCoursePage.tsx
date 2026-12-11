@@ -1,5 +1,8 @@
+'use client';
+
 import React from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { ArrowRight, CheckCircle2, Award, Users, Briefcase, Palette, MousePointer2, Smartphone, Play, ChevronDown, ChevronUp, BookOpen, X } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { supabase } from '../lib/supabase';
@@ -11,7 +14,7 @@ const UiUxDesignCoursePage: React.FC = () => {
     const [isEnrolled, setIsEnrolled] = React.useState(false);
     const [showFormModal, setShowFormModal] = React.useState(true);
     const { user } = useAuth();
-    const navigate = useNavigate();
+    const router = useRouter();
 
     React.useEffect(() => {
         if (!user) return;
@@ -184,7 +187,7 @@ const UiUxDesignCoursePage: React.FC = () => {
                                         onClick={() => setPreviewPlaying(true)}
                                     >
                                         <img
-                                            src="/Public/uiux-course-thumbnail.webp"
+                                            src="/uiux-course-thumbnail.webp"
                                             alt="Course Preview"
                                             className="w-full h-full object-cover opacity-80 group-hover:opacity-60 transition-opacity duration-300"
                                         />
@@ -246,11 +249,11 @@ const UiUxDesignCoursePage: React.FC = () => {
 
                                         <div className="pt-2 flex flex-col sm:flex-row gap-4 justify-center">
                                             {isEnrolled ? (
-                                                <button onClick={() => navigate('/play/ui-ux-design')} className="w-full sm:w-auto inline-flex justify-center px-8 py-4 md:px-12 md:py-6 bg-green-600 hover:bg-green-700 text-white font-black rounded-xl md:rounded-2xl transition-all shadow-xl shadow-green-600/30 text-base md:text-lg uppercase tracking-widest group items-center gap-3 md:gap-4">
+                                                <button onClick={() => router.push('/play/ui-ux-design')} className="w-full sm:w-auto inline-flex justify-center px-8 py-4 md:px-12 md:py-6 bg-green-600 hover:bg-green-700 text-white font-black rounded-xl md:rounded-2xl transition-all shadow-xl shadow-green-600/30 text-base md:text-lg uppercase tracking-widest group items-center gap-3 md:gap-4">
                                                     Continue Learning <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
                                                 </button>
                                             ) : (
-                                                <Link to="/checkout/ui-ux-design" className="w-full sm:w-auto inline-flex justify-center px-8 py-4 md:px-12 md:py-6 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-xl md:rounded-2xl transition-all shadow-xl md:shadow-2xl shadow-tech-blue/30 hover:shadow-xl text-base md:text-lg uppercase tracking-widest group items-center gap-3 md:gap-4">
+                                                <Link href="/checkout/ui-ux-design" className="w-full sm:w-auto inline-flex justify-center px-8 py-4 md:px-12 md:py-6 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-xl md:rounded-2xl transition-all shadow-xl md:shadow-2xl shadow-tech-blue/30 hover:shadow-xl text-base md:text-lg uppercase tracking-widest group items-center gap-3 md:gap-4">
                                                     Enroll Now <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
                                                 </Link>
                                             )}
@@ -458,7 +461,7 @@ const UiUxDesignCoursePage: React.FC = () => {
                                 <div className="absolute inset-0 bg-tech-blue/20 rounded-3xl blur-2xl group-hover:bg-tech-blue/30 transition-colors duration-500"></div>
                                 <div className="relative rounded-3xl overflow-hidden border border-slate-200 shadow-2xl bg-white p-2">
                                     <img
-                                        src="/Public/sample-certificate.webp"
+                                        src="/sample-certificate.webp"
                                         alt="Course Certificate Sample"
                                         className="w-full h-auto rounded-2xl transform group-hover:scale-105 transition-transform duration-500"
                                     />

@@ -1,5 +1,7 @@
+'use client';
+
 import React, { useEffect, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useRouter } from 'next/navigation';
 import { Download, ArrowLeft, Award } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { supabase } from '../lib/supabase';
@@ -13,12 +15,12 @@ interface Enrollment {
 const CertificatePage: React.FC = () => {
     const canvasRef = useRef<HTMLCanvasElement>(null);
     const { user, loading } = useAuth();
-    const navigate = useNavigate();
+    const router = useRouter();
     const [enrollment, setEnrollment] = useState<Enrollment | null>(null);
     const [studentName, setStudentName] = useState('');
 
     useEffect(() => {
-        if (!loading && !user) navigate('/login');
+        if (!loading && !user) router.push('/login');
     }, [user, loading]);
 
     useEffect(() => {
@@ -27,7 +29,7 @@ const CertificatePage: React.FC = () => {
             supabase.from('enrollments').select('course_name, certificate_id, completed_at').eq('user_id', user.id).not('completed_at', 'is', null).single(),
             supabase.from('profiles').select('full_name').eq('id', user.id).single(),
         ]).then(([{ data: enroll }, { data: profile }]) => {
-            if (!enroll) { navigate('/dashboard'); return; }
+            if (!enroll) { router.push('/dashboard'); return; }
             setEnrollment(enroll);
             setStudentName(profile?.full_name || user.user_metadata?.full_name || 'Student');
         });
@@ -173,7 +175,7 @@ const CertificatePage: React.FC = () => {
     return (
         <div className="min-h-screen pt-32 pb-20 px-6 bg-slate-50">
             <div className="container mx-auto max-w-5xl">
-                <button onClick={() => navigate('/dashboard?tab=certificates')} className="flex items-center gap-2 text-slate-500 hover:text-tech-blue font-semibold mb-8 transition-colors group">
+                <button onClick={() => router.push('/dashboard?tab=certificates')} className="flex items-center gap-2 text-slate-500 hover:text-tech-blue font-semibold mb-8 transition-colors group">
                     <ArrowLeft size={20} className="group-hover:-translate-x-1 transition-transform" /> Back to Dashboard
                 </button>
 

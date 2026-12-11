@@ -1,14 +1,17 @@
+'use client';
+
 import React, { useEffect } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
 const SignupPage: React.FC = () => {
     const { user, signInWithGoogle } = useAuth();
-    const navigate = useNavigate();
+    const router = useRouter();
 
     useEffect(() => {
-        if (user) navigate('/dashboard');
+        if (user) router.push('/dashboard');
     }, [user]);
 
     return (
@@ -18,7 +21,7 @@ const SignupPage: React.FC = () => {
 
             <div className="sm:mx-auto sm:w-full sm:max-w-md relative z-10">
                 <div className="text-center mb-10">
-                    <Link to="/" className="inline-flex items-center gap-2 text-slate-400 hover:text-tech-blue transition-colors mb-6 text-sm font-bold uppercase tracking-wider">
+                    <Link href="/" className="inline-flex items-center gap-2 text-slate-400 hover:text-tech-blue transition-colors mb-6 text-sm font-bold uppercase tracking-wider">
                         <ArrowLeft size={16} /> Back to Home
                     </Link>
                     <h2 className="text-4xl md:text-5xl font-black text-app-slate tracking-tight">Welcome</h2>
@@ -48,7 +51,7 @@ const SignupPage: React.FC = () => {
                     <div className="mt-6 text-center">
                         <p className="text-slate-500 text-sm font-medium">
                             Already have an account?{' '}
-                            <Link to="/login" className="font-bold text-tech-blue hover:text-blue-700 transition-colors">Sign in with email</Link>
+                            <Link href="/login" className="font-bold text-tech-blue hover:text-blue-700 transition-colors">Sign in with email</Link>
                         </p>
                     </div>
                 </div>

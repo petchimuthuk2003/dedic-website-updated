@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { BookOpen, Code, Smartphone, Palette, Layers, CheckCircle2, ArrowRight, Award, Users, Briefcase } from 'lucide-react';
 
 const InternshipsPage: React.FC = () => {
@@ -167,7 +167,7 @@ const InternshipsPage: React.FC = () => {
                                         {/* Enroll Button */}
                                         <div className="pt-4">
                                             <Link
-                                                to={course.id === '2' ? "/courses/ui-ux-design" : course.id === '3' ? "/courses/web-development" : course.id === '4' ? "/courses/mobile-app-development" : course.id === '5' ? "/courses/fullstack-development" : course.id === '6' ? "/courses/python" : "/contact"}
+                                                href={course.id === '2' ? "/courses/ui-ux-design" : course.id === '3' ? "/courses/web-development" : course.id === '4' ? "/courses/mobile-app-development" : course.id === '5' ? "/courses/fullstack-development" : course.id === '6' ? "/courses/python" : "/contact"}
                                                 className="w-full px-8 py-4 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-xl transition-all shadow-xl shadow-tech-blue/20 text-sm uppercase tracking-widest group flex items-center justify-center gap-3"
                                             >
                                                 Enroll Now <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
@@ -281,7 +281,7 @@ const InternshipsPage: React.FC = () => {
                                     All our internships include practical sessions designed to prepare you for real-world challenges and career advancement.
                                 </p>
                                 <div className="flex flex-col sm:flex-row gap-6 justify-center items-center pt-2">
-                                    <Link to="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-2xl shadow-tech-blue/30 text-sm uppercase tracking-widest group flex items-center justify-center">
+                                    <Link href="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-2xl shadow-tech-blue/30 text-sm uppercase tracking-widest group flex items-center justify-center">
                                         Get Started Today <ArrowRight className="inline ml-2 group-hover:translate-x-2 transition-transform" />
                                     </Link>
                                 </div>

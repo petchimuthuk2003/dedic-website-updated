@@ -1,5 +1,8 @@
+'use client';
+
 import React, { useEffect, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { supabase } from '../lib/supabase';
@@ -9,12 +12,12 @@ const DEMO_PASSWORD = 'Demo@1234';
 
 const LoginPage: React.FC = () => {
     const { user, signInWithGoogle, signInWithEmail, loading } = useAuth();
-    const navigate = useNavigate();
+    const router = useRouter();
     const [demoLoading, setDemoLoading] = useState(false);
     const [demoError, setDemoError] = useState('');
 
     useEffect(() => {
-        if (!loading && user) navigate('/dashboard', { replace: true });
+        if (!loading && user) router.replace('/dashboard');
     }, [user, loading]);
 
     const handleDemoLogin = async () => {
@@ -34,7 +37,7 @@ const LoginPage: React.FC = () => {
                 completed_lessons: [],
             });
         }
-        navigate('/play/ui-ux-design', { replace: true });
+        router.replace('/play/ui-ux-design');
     };
 
     if (loading) return null;
@@ -46,7 +49,7 @@ const LoginPage: React.FC = () => {
 
             <div className="sm:mx-auto sm:w-full sm:max-w-md relative z-10">
                 <div className="text-center mb-10">
-                    <Link to="/" className="inline-flex items-center gap-2 text-slate-400 hover:text-tech-blue transition-colors mb-6 text-sm font-bold uppercase tracking-wider">
+                    <Link href="/" className="inline-flex items-center gap-2 text-slate-400 hover:text-tech-blue transition-colors mb-6 text-sm font-bold uppercase tracking-wider">
                         <ArrowLeft size={16} /> Back to Home
                     </Link>
                     <h2 className="text-4xl font-black text-app-slate tracking-tight">Welcome</h2>
@@ -75,7 +78,7 @@ const LoginPage: React.FC = () => {
                         New user? An account will be created automatically.
                     </p>
 
-                    {import.meta.env.DEV && (
+                    {(process.env.NODE_ENV === 'development') && (
                     <div className="mt-6 border-t border-slate-100 pt-6">
                         <p className="text-center text-xs text-slate-400 font-bold uppercase tracking-wider mb-4">Or try a demo</p>
                         <button

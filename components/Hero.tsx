@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { ArrowRight, Zap, ChevronDown } from 'lucide-react';
 
 const Hero: React.FC = () => {
@@ -32,10 +32,10 @@ const Hero: React.FC = () => {
         </p>
 
         <div className="flex flex-row gap-3 sm:gap-8 items-center justify-center mb-16 md:mb-32 w-full sm:w-auto px-2 sm:px-0">
-          <Link to="/contact" className="flex-1 sm:flex-none px-4 sm:px-8 py-3.5 sm:py-4 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-xl sm:rounded-2xl transition-all flex items-center justify-center gap-2 sm:gap-4 shadow-xl sm:shadow-2xl shadow-tech-blue/20 group text-[11px] sm:text-sm uppercase tracking-wider sm:tracking-widest whitespace-nowrap">
+          <Link href="/contact" className="flex-1 sm:flex-none px-4 sm:px-8 py-3.5 sm:py-4 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-xl sm:rounded-2xl transition-all flex items-center justify-center gap-2 sm:gap-4 shadow-xl sm:shadow-2xl shadow-tech-blue/20 group text-[11px] sm:text-sm uppercase tracking-wider sm:tracking-widest whitespace-nowrap">
             Book a Free Strategy Call <ArrowRight size={16} className="group-hover:translate-x-1 sm:group-hover:translate-x-2 transition-transform sm:w-[18px] sm:h-[18px]" />
           </Link>
-          <Link to="/portfolio" className="flex-1 sm:flex-none px-4 sm:px-8 py-3.5 sm:py-4 bg-white border border-slate-200 text-app-slate hover:bg-slate-50 font-black rounded-xl sm:rounded-2xl transition-all flex items-center justify-center gap-2 sm:gap-4 text-[11px] sm:text-sm uppercase tracking-wider sm:tracking-widest whitespace-nowrap">
+          <Link href="/products" className="flex-1 sm:flex-none px-4 sm:px-8 py-3.5 sm:py-4 bg-white border border-slate-200 text-app-slate hover:bg-slate-50 font-black rounded-xl sm:rounded-2xl transition-all flex items-center justify-center gap-2 sm:gap-4 text-[11px] sm:text-sm uppercase tracking-wider sm:tracking-widest whitespace-nowrap">
             View Case Studies
           </Link>
         </div>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { Target, Eye, Heart, Lightbulb, Code2, Users, Zap, Shield } from 'lucide-react';
 
 const AboutUs: React.FC = () => {
@@ -101,7 +101,7 @@ const AboutUs: React.FC = () => {
                                 <div className="relative rounded-3xl overflow-hidden glass-panel p-12 border-slate-200">
                                     <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(37,99,235,0.08),transparent_70%)]"></div>
                                     <img
-                                        src="/Public/man-image.png"
+                                        src="/man-image.png"
                                         alt="Who We Are"
                                         className="w-full object-contain relative z-10"
                                     />
@@ -246,7 +246,7 @@ const AboutUs: React.FC = () => {
                                     Let's collaborate to bring your vision to life. Our team is ready to help you achieve extraordinary results.
                                 </p>
                                 <div className="flex flex-col sm:flex-row gap-6 justify-center items-center pt-2">
-                                    <Link to="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-2xl shadow-tech-blue/30 text-sm uppercase tracking-widest group block text-center">
+                                    <Link href="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-2xl shadow-tech-blue/30 text-sm uppercase tracking-widest group block text-center">
                                         Get Started Today
                                     </Link>
                                 </div>

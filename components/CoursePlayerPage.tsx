@@ -1,6 +1,9 @@
+'use client';
+
 import React, { useState, useEffect } from 'react';
 import { ArrowLeft, Menu, ChevronLeft, ChevronRight, MessageSquare, Award, ChevronsRight, CheckCircle2 } from 'lucide-react';
-import { Link, useNavigate } from 'react-router-dom';
+import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { supabase } from '../lib/supabase';
 import { useAuth } from '../context/AuthContext';
 
@@ -124,7 +127,7 @@ const CoursePlayerPage: React.FC = () => {
     const [autoNextCountdown, setAutoNextCountdown] = useState<number | null>(null);
     const countdownRef = React.useRef<ReturnType<typeof setInterval> | null>(null);
     const { user, loading: authLoading }          = useAuth();
-    const navigate = useNavigate();
+    const router = useRouter();
 
     const activeLesson    = ALL_LESSONS[activeLessonIdx];
     const progress        = Math.round((completedLessons.length / ALL_LESSONS.length) * 100);
@@ -141,7 +144,7 @@ const CoursePlayerPage: React.FC = () => {
     // ── Auth + enrollment gate ──────────────────────────────────────────────
     useEffect(() => {
         if (authLoading) return;
-        if (!user) { navigate('/login'); return; }
+        if (!user) { router.push('/login'); return; }
 
         supabase
             .from('enrollments')
@@ -153,7 +156,7 @@ const CoursePlayerPage: React.FC = () => {
                 if (error) console.error('Enrollment fetch error:', error);
                 if (!data) {
                     setIsEnrolled(false);
-                    navigate('/checkout/ui-ux-design');
+                    router.push('/checkout/ui-ux-design');
                     return;
                 }
                 setEnrollmentId(data.id);
@@ -171,7 +174,7 @@ const CoursePlayerPage: React.FC = () => {
             completed_lessons: updated,
             ...(isNowComplete ? { completed_at: new Date().toISOString(), certificate_id: certId } : {}),
         }).eq('id', enrollId);
-        if (!error && isNowComplete) navigate('/dashboard?tab=certificates');
+        if (!error && isNowComplete) router.push('/dashboard?tab=certificates');
         return !error;
     };
 
@@ -254,7 +257,7 @@ const CoursePlayerPage: React.FC = () => {
             {/* ── Top Navigation ── */}
             <header className="h-16 bg-white border-b border-slate-200 flex items-center justify-between px-4 md:px-6 z-30 shrink-0">
                 <div className="flex items-center gap-3 md:gap-4 overflow-hidden">
-                    <Link to="/courses/ui-ux-design" className="text-slate-500 hover:text-tech-blue transition-colors flex-shrink-0">
+                    <Link href="/courses/ui-ux-design" className="text-slate-500 hover:text-tech-blue transition-colors flex-shrink-0">
                         <ArrowLeft size={20} />
                     </Link>
                     <button onClick={() => setIsSidebarOpen(!isSidebarOpen)} className="text-slate-500 hover:text-tech-blue flex-shrink-0">
@@ -357,7 +360,7 @@ const CoursePlayerPage: React.FC = () => {
 
                     {/* Certificate */}
                     <div
-                        onClick={() => isCourseComplete && navigate('/dashboard?tab=certificates')}
+                        onClick={() => isCourseComplete && router.push('/dashboard?tab=certificates')}
                         className={`p-4 md:p-6 border-t border-slate-200 min-w-[280px] flex items-center gap-3 font-black transition-colors ${
                             isCourseComplete ? 'bg-green-50 hover:bg-green-100 cursor-pointer text-green-700' : 'bg-white text-slate-400 cursor-not-allowed'
                         }`}

@@ -1,20 +1,40 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Dedic Infotech Website
 
-# Run and deploy your AI Studio app
+Next.js App Router site for [dedicinfotech.com](https://dedicinfotech.com) — SEO-ready product and services marketing, plus courses/auth.
 
-This contains everything you need to run your app locally.
+## Stack
 
-View your app in AI Studio: https://ai.studio/apps/drive/1sV4FduvG3bFLGjZj6__4LMPwmpuboCYL
+- Next.js 15 (App Router)
+- TypeScript + Tailwind CSS
+- Supabase auth (courses)
+- EmailJS contact form
 
-## Run Locally
+## Develop
 
-**Prerequisites:**  Node.js
+```bash
+npm install
+cp .env.example .env.local   # fill values
+npm run dev
+```
 
+Open [http://localhost:3000](http://localhost:3000).
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Build & run
+
+```bash
+npm run build
+npm start
+```
+
+## Key routes
+
+| Path | Purpose |
+|------|---------|
+| `/` | Home |
+| `/products` | Product catalog |
+| `/products/[slug]` | Product SEO pages |
+| `/services` | Agency services |
+| `/courses/*` | Training |
+| `/contact` | Contact |
+
+`/portfolio` permanently redirects to `/products`.

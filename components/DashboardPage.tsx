@@ -1,7 +1,9 @@
+'use client';
+
 import React, { useState, useEffect } from 'react';
 import { User, BookOpen, Award, LogOut, ChevronRight, GraduationCap } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
-import { useNavigate, useSearchParams } from 'react-router-dom';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { supabase } from '../lib/supabase';
 
 interface Enrollment {
@@ -19,8 +21,8 @@ interface Enrollment {
 const DashboardPage: React.FC = () => {
     const [activeTab, setActiveTab] = useState('profile');
     const { user, signOut, loading } = useAuth();
-    const navigate = useNavigate();
-    const [searchParams] = useSearchParams();
+    const router = useRouter();
+    const searchParams = useSearchParams();
     const [enrollments, setEnrollments] = useState<Enrollment[]>([]);
     const [userData, setUserData] = useState({ fullName: '', email: '', phone: '', location: '' });
     const [saving, setSaving] = useState(false);
@@ -28,7 +30,7 @@ const DashboardPage: React.FC = () => {
 
     useEffect(() => {
         if (loading) return;
-        if (!user) { navigate('/login'); return; }
+        if (!user) { router.push('/login'); return; }
         supabase.from('enrollments').select('*').eq('user_id', user.id).then(({ data }) => {
             if (data) setEnrollments(data);
         });
@@ -112,7 +114,7 @@ const DashboardPage: React.FC = () => {
                             </nav>
 
                             <div className="mt-8 pt-8 border-t border-slate-200">
-                                <button onClick={() => { signOut(); navigate('/'); }}
+                                <button onClick={() => { signOut(); router.push('/'); }}
                                     className="w-full flex items-center gap-3 px-6 py-4 rounded-xl transition-all font-bold text-sm uppercase tracking-wider text-red-500 hover:bg-red-50">
                                     <LogOut size={18} /> Logout
                                 </button>
@@ -201,7 +203,7 @@ const DashboardPage: React.FC = () => {
                                             <BookOpen size={40} className="mx-auto text-slate-300 mb-4" />
                                             <h3 className="text-xl font-bold text-app-slate mb-2">No Courses Yet</h3>
                                             <p className="text-slate-500 mb-6">You haven't enrolled in any courses yet.</p>
-                                            <button onClick={() => navigate('/courses')}
+                                            <button onClick={() => router.push('/courses')}
                                                 className="px-6 py-3 bg-tech-blue text-white font-bold rounded-xl hover:bg-blue-700 transition-all text-xs uppercase tracking-wider">
                                                 Browse Courses
                                             </button>
@@ -210,7 +212,7 @@ const DashboardPage: React.FC = () => {
                                         <div key={enrollment.id} className="glass-panel p-6 rounded-3xl border border-white/50 shadow-xl bg-white/60 hover:shadow-2xl transition-all group">
                                             <div className="flex flex-col md:flex-row gap-6 items-center">
                                                 <div className="w-full md:w-48 h-auto aspect-video rounded-2xl bg-slate-200 overflow-hidden flex-shrink-0">
-                                                    <img src="/Public/uiux-course-thumbnail.webp" alt={enrollment.course_name} className="w-full h-full object-cover" />
+                                                    <img src="/uiux-course-thumbnail.webp" alt={enrollment.course_name} className="w-full h-full object-cover" />
                                                 </div>
                                                 <div className="flex-grow w-full">
                                                     <div className="flex justify-between items-start mb-2">
@@ -230,7 +232,7 @@ const DashboardPage: React.FC = () => {
                                                     )}
                                                 </div>
                                                 <div className="flex-shrink-0 w-full md:w-auto mt-4 md:mt-0">
-                                                    <button onClick={() => navigate('/play/ui-ux-design')}
+                                                    <button onClick={() => router.push('/play/ui-ux-design')}
                                                         className="w-full md:w-auto px-6 py-3 bg-tech-blue text-white font-bold rounded-xl shadow-lg shadow-tech-blue/20 hover:bg-blue-700 transition-all text-xs uppercase tracking-wider">
                                                         Continue
                                                     </button>
@@ -270,7 +272,7 @@ const DashboardPage: React.FC = () => {
                                                     <p className="text-slate-500 text-sm">Completed on: <span className="font-semibold text-app-slate">{new Date(enrollment.completed_at!).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' })}</span></p>
                                                     <p className="text-xs font-mono text-tech-blue mt-1">{enrollment.certificate_id}</p>
                                                 </div>
-                                                <button onClick={() => navigate(`/certificate/${enrollment.course_id}`)}
+                                                <button onClick={() => router.push(`/certificate/${enrollment.course_id}`)}
                                                     className="flex-shrink-0 px-6 py-3 bg-tech-blue text-white font-bold rounded-xl shadow-lg shadow-tech-blue/20 hover:bg-blue-700 transition-all text-xs uppercase tracking-wider">
                                                     View & Download
                                                 </button>

@@ -1,15 +1,17 @@
+'use client';
+
 
 import React, { useState } from 'react';
 import { SERVICES, IconMap } from '../constants';
 import { ArrowUpRight } from 'lucide-react';
 
 const serviceImages: Record<string, string> = {
-  '1': '/Public/what-we-offer/web-developement.webp',
-  '2': '/Public/what-we-offer/mobile-app-developement.webp',
-  '3': '/Public/what-we-offer/software-development-image.webp',
-  '4': '/Public/what-we-offer/digital-marketing.webp',
-  '5': '/Public/what-we-offer/uiux-design.webp',
-  '6': '/Public/what-we-offer/cloud-solutions.webp'
+  '1': '/what-we-offer/web-developement.webp',
+  '2': '/what-we-offer/mobile-app-developement.webp',
+  '3': '/what-we-offer/software-development-image.webp',
+  '4': '/what-we-offer/digital-marketing.webp',
+  '5': '/what-we-offer/uiux-design.webp',
+  '6': '/what-we-offer/cloud-solutions.webp'
 };
 
 const Services: React.FC = () => {

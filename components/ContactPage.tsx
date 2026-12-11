@@ -1,12 +1,14 @@
+'use client';
+
 
 import React, { useState } from 'react';
 import { Mail, Phone, MapPin, Send, MessageSquare, User, Smartphone } from 'lucide-react';
 import emailjs from '@emailjs/browser';
 import { supabase } from '../lib/supabase';
 
-const SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
-const TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
-const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+const SERVICE_ID = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || process.env.VITE_EMAILJS_SERVICE_ID || '';
+const TEMPLATE_ID = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID || process.env.VITE_EMAILJS_TEMPLATE_ID || '';
+const PUBLIC_KEY = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || process.env.VITE_EMAILJS_PUBLIC_KEY || '';
 
 const ContactPage: React.FC = () => {
     const [formData, setFormData] = useState({ name: '', email: '', phone: '', subject: '', message: '' });
@@ -229,8 +231,7 @@ const ContactPage: React.FC = () => {
                             <button type="submit" disabled={status === 'sending'} className="w-full py-4 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-xl transition-all shadow-xl shadow-tech-blue/20 flex items-center justify-center gap-3 uppercase tracking-widest group disabled:opacity-70">
                                 {status === 'sending' ? <><span className="w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin"></span> Sending...</> : <>Send Message <Send size={18} className="group-hover:translate-x-1 transition-transform" /></>}
                             </button>
-                            {status === 'success' && <p className="text-green-500 font-bold text-center text-sm">✅ Message sent! We'll get back to you soon.</p>}
-                            {status === 'error' && <p className="text-red-500 font-bold text-center text-sm">❌ Failed to send. Please try again or email us directly.</p>}
+                            {status === 'error' && <p className="text-red-500 font-bold text-center text-sm">Failed to send. Please try again or email us directly.</p>}
                         </form>
                         )}
                     </div>

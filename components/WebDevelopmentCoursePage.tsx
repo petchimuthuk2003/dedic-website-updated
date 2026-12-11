@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { ArrowRight, Code, Database, Server, Smartphone, ExternalLink, ShieldCheck, Rocket, Layout, Globe } from 'lucide-react';
 
 const WebDevelopmentCoursePage: React.FC = () => {
@@ -26,7 +26,7 @@ const WebDevelopmentCoursePage: React.FC = () => {
                                 Build modern, responsive websites and web applications with the latest technologies and frameworks.
                             </p>
                             <div className="flex justify-center pt-8">
-                                <Link to="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-xl shadow-tech-blue/30 text-sm uppercase tracking-widest group flex items-center gap-3">
+                                <Link href="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-xl shadow-tech-blue/30 text-sm uppercase tracking-widest group flex items-center gap-3">
                                     Enroll Now <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
                                 </Link>
                             </div>
@@ -208,7 +208,7 @@ const WebDevelopmentCoursePage: React.FC = () => {
                                     Join our next cohort and transform your career with in-demand web development skills.
                                 </p>
                                 <div className="flex flex-col sm:flex-row gap-6 justify-center items-center pt-2">
-                                    <Link to="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-2xl shadow-tech-blue/30 text-sm uppercase tracking-widest group flex items-center justify-center gap-3">
+                                    <Link href="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-2xl shadow-tech-blue/30 text-sm uppercase tracking-widest group flex items-center justify-center gap-3">
                                         Enroll Now <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
                                     </Link>
                                 </div>

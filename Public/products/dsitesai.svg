@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="DSitesAI">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="980" cy="120" r="180" fill="rgba(255,255,255,0.08)"/>
+  <circle cx="160" cy="520" r="220" fill="rgba(0,0,0,0.08)"/>
+  <text x="72" y="280" fill="#fff" font-family="Arial,sans-serif" font-size="64" font-weight="700">DSitesAI</text>
+  <text x="72" y="350" fill="rgba(255,255,255,0.9)" font-family="Arial,sans-serif" font-size="28">AI website builder for India</text>
+  <text x="72" y="560" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="22">Dedic Infotech</text>
+</svg>

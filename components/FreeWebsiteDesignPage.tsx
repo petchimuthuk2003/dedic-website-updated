@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useState } from 'react';
 import { CheckCircle2, Star, ArrowRight, MessageCircle, Zap, Shield, TrendingUp } from 'lucide-react';
 
@@ -7,13 +9,13 @@ const portfolioItems = [
     {
         title: 'Book My Festive',
         description: 'Festive event booking platform — increased bookings by 3x',
-        image: '/Public/bookmyfestive.webp',
+        image: '/bookmyfestive.webp',
         link: 'https://bookmyfestive.com/',
     },
     {
         title: 'Customine',
         description: 'Custom solutions platform — launched in under 30 days',
-        image: '/Public/customine.webp',
+        image: '/customine.webp',
         link: 'http://customine.in/',
     },
 ];

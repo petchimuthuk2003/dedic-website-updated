@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { Globe, Smartphone, Code2, Users, CheckCircle2, ArrowRight, Sparkles } from 'lucide-react';
 
 const ServicesPage: React.FC = () => {
@@ -9,7 +9,7 @@ const ServicesPage: React.FC = () => {
                             icon: Globe,
                             title: 'Web Development',
                             description: 'Conversion-focused websites designed to turn visitors into paying customers. We build fast, scalable sites that generate real leads for your business.',
-                            image: '/Public/what-we-offer/web-developement.webp',
+                            image: '/what-we-offer/web-developement.webp',
                             features: [
                                 'Conversion-Optimised Landing Pages',
                                 'SEO-Optimized Architecture',
@@ -25,7 +25,7 @@ const ServicesPage: React.FC = () => {
                             icon: Smartphone,
                             title: 'Web Applications',
                             description: 'Scalable platforms built to streamline your operations and support business growth. From booking systems to client portals — we build it right.',
-                            image: '/Public/what-we-offer/mobile-app-developement.webp',
+                            image: '/what-we-offer/mobile-app-developement.webp',
                             features: [
                                 'Custom Business Logic & Workflows',
                                 'Real-Time Data & Dashboards',
@@ -41,7 +41,7 @@ const ServicesPage: React.FC = () => {
                             icon: Users,
                             title: 'UI/UX Optimisation',
                             description: 'Improve user experience and increase conversion rates with modern, research-backed design. Better UX means more customers completing the actions you want.',
-                            image: '/Public/what-we-offer/uiux-design.webp',
+                            image: '/what-we-offer/uiux-design.webp',
                             features: [
                                 'Conversion Rate Optimisation (CRO)',
                                 'User Research & Heatmap Analysis',
@@ -57,7 +57,7 @@ const ServicesPage: React.FC = () => {
                             icon: Code2,
                             title: 'Maintenance & Growth',
                             description: 'Continuous support to ensure your digital presence keeps performing. We monitor, optimise, and evolve your platform so you never fall behind.',
-                            image: '/Public/what-we-offer/software-development-image.webp',
+                            image: '/what-we-offer/software-development-image.webp',
                             features: [
                                 'Performance Monitoring & Uptime',
                                 'Security Updates & Patching',
@@ -228,7 +228,7 @@ const ServicesPage: React.FC = () => {
                                     Book a free strategy call and we'll share tailored ideas for your business — no commitment, no fluff.
                                 </p>
                                 <div className="flex flex-col sm:flex-row gap-6 justify-center items-center pt-2">
-                                    <Link to="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-2xl shadow-tech-blue/30 text-sm uppercase tracking-widest group flex items-center justify-center">
+                                    <Link href="/contact" className="px-10 py-5 bg-tech-blue hover:bg-blue-700 text-white font-black rounded-2xl transition-all shadow-2xl shadow-tech-blue/30 text-sm uppercase tracking-widest group flex items-center justify-center">
                                         Book a Free Strategy Call <ArrowRight className="inline ml-2 group-hover:translate-x-2 transition-transform" />
                                     </Link>
                                 </div>

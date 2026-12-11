@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import Link from 'next/link';
 import { ArrowRight, Sparkles } from 'lucide-react';
 
 const CoursesPage: React.FC = () => {
@@ -21,12 +21,12 @@ const CoursesPage: React.FC = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
 
                     {/* UI/UX Design Master Course with AI */}
-                    <Link to="/courses/ui-ux-design" className="group block relative bg-white rounded-3xl p-4 transition-all duration-500 hover:shadow-2xl hover:shadow-tech-blue/10 border border-slate-100 hover:border-tech-blue/30 overflow-hidden cursor-pointer">
+                    <Link href="/courses/ui-ux-design" className="group block relative bg-white rounded-3xl p-4 transition-all duration-500 hover:shadow-2xl hover:shadow-tech-blue/10 border border-slate-100 hover:border-tech-blue/30 overflow-hidden cursor-pointer">
 
                         {/* Image Area */}
                         <div className="relative w-full aspect-video rounded-2xl overflow-hidden mb-6 group-hover:scale-[1.02] transition-transform duration-700">
                             <img
-                                src="/Public/uiux-course-thumbnail.webp"
+                                src="/uiux-course-thumbnail.webp"
                                 alt="UI/UX Design Master Course with AI"
                                 className="w-full h-full object-cover"
                             />

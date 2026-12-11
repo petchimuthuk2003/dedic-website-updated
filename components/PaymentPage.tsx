@@ -1,5 +1,7 @@
+'use client';
+
 import React, { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useRouter } from 'next/navigation';
 import { ArrowLeft, ShieldCheck, CheckCircle2, Zap } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { supabase } from '../lib/supabase';
@@ -14,16 +16,16 @@ const COURSE = {
     amount: 399,
 };
 
-const RAZORPAY_KEY = import.meta.env.VITE_RAZORPAY_KEY_ID;
+const RAZORPAY_KEY = process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID || process.env.VITE_RAZORPAY_KEY_ID || '';
 
 const PaymentPage: React.FC = () => {
-    const navigate = useNavigate();
+    const router = useRouter();
     const { user, loading } = useAuth();
     const [profile, setProfile] = useState({ fullName: '', email: '', phone: '' });
     const [paying, setPaying] = useState(false);
 
     useEffect(() => {
-        if (!loading && !user) navigate('/login');
+        if (!loading && !user) router.push('/login');
     }, [user, loading]);
 
     useEffect(() => {
@@ -65,7 +67,7 @@ const PaymentPage: React.FC = () => {
             currency: 'INR',
             name: 'Dedic Infotech',
             description: COURSE.name,
-            image: '/Public/dedic-logo.png',
+            image: '/dedic-logo.png',
             prefill: {
                 name: profile.fullName,
                 email: profile.email,
@@ -90,7 +92,7 @@ const PaymentPage: React.FC = () => {
                     alert(`Payment received (${response.razorpay_payment_id}) but enrollment failed: ${error.message}\n\nPlease contact support with this payment ID.`);
                     return;
                 }
-                navigate('/play/ui-ux-design');
+                router.push('/play/ui-ux-design');
             },
             modal: {
                 ondismiss: () => setPaying(false),
@@ -113,7 +115,7 @@ const PaymentPage: React.FC = () => {
 
             <main className="flex-grow z-10 px-4 md:px-6">
                 <div className="container mx-auto max-w-6xl">
-                    <button onClick={() => navigate(-1)} className="flex items-center gap-2 text-slate-500 hover:text-tech-blue font-semibold mb-8 transition-colors group">
+                    <button onClick={() => router.back()} className="flex items-center gap-2 text-slate-500 hover:text-tech-blue font-semibold mb-8 transition-colors group">
                         <ArrowLeft size={20} className="group-hover:-translate-x-1 transition-transform" />
                         Back to Course
                     </button>
@@ -162,7 +164,7 @@ const PaymentPage: React.FC = () => {
                                     <h3 className="text-2xl font-black text-app-slate mb-6">Order Summary</h3>
                                     <div className="flex gap-5 items-center bg-white p-5 rounded-2xl border border-slate-100 shadow-sm">
                                         <div className="w-20 h-20 rounded-xl bg-slate-900 flex-shrink-0 overflow-hidden relative shadow-inner">
-                                            <img src="/Public/uiux-course-thumbnail.webp" alt="Course Thumbnail" className="absolute inset-0 w-full h-full object-cover opacity-90" />
+                                            <img src="/uiux-course-thumbnail.webp" alt="Course Thumbnail" className="absolute inset-0 w-full h-full object-cover opacity-90" />
                                         </div>
                                         <div>
                                             <h4 className="font-bold text-app-slate leading-snug text-lg">{COURSE.name}</h4>

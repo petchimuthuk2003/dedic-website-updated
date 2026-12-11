@@ -63,18 +63,18 @@ export const SERVICES: Service[] = [
 ];
 
 export const TECH_STACK: TechItem[] = [
-  { name: 'React JS', icon: '/Public/tech-stack-images/react-logo.webp', isImage: true },
-  { name: 'Angular', icon: '/Public/tech-stack-images/angular-logo.webp', isImage: true },
-  { name: 'Next JS', icon: '/Public/tech-stack-images/next-js-logo.webp', isImage: true },
-  { name: 'Node JS', icon: '/Public/tech-stack-images/node-js-logo.webp', isImage: true },
-  { name: 'Flutter', icon: '/Public/tech-stack-images/flutter-logo.webp', isImage: true },
-  { name: 'React Native', icon: '/Public/tech-stack-images/react-logo.webp', isImage: true },
-  { name: 'AWS', icon: '/Public/tech-stack-images/aws-logo.webp', isImage: true },  
-  { name: 'SQL', icon: '/Public/tech-stack-images/sql-logo.webp', isImage: true },
-  { name: 'Mongo DB', icon: '/Public/tech-stack-images/mongodb-logo.webp', isImage: true },
-  { name: 'Figma', icon: '/Public/tech-stack-images/figma-logo.webp', isImage: true },
-  { name: 'Photoshop', icon: '/Public/tech-stack-images/photoshop-logo.webp', isImage: true },
-  { name: 'Illustrator', icon: '/Public/tech-stack-images/illustrator-logo.webp', isImage: true }
+  { name: 'React JS', icon: '/tech-stack-images/react-logo.webp', isImage: true },
+  { name: 'Angular', icon: '/tech-stack-images/angular-logo.webp', isImage: true },
+  { name: 'Next JS', icon: '/tech-stack-images/next-js-logo.webp', isImage: true },
+  { name: 'Node JS', icon: '/tech-stack-images/node-js-logo.webp', isImage: true },
+  { name: 'Flutter', icon: '/tech-stack-images/flutter-logo.webp', isImage: true },
+  { name: 'React Native', icon: '/tech-stack-images/react-logo.webp', isImage: true },
+  { name: 'AWS', icon: '/tech-stack-images/aws-logo.webp', isImage: true },  
+  { name: 'SQL', icon: '/tech-stack-images/sql-logo.webp', isImage: true },
+  { name: 'Mongo DB', icon: '/tech-stack-images/mongodb-logo.webp', isImage: true },
+  { name: 'Figma', icon: '/tech-stack-images/figma-logo.webp', isImage: true },
+  { name: 'Photoshop', icon: '/tech-stack-images/photoshop-logo.webp', isImage: true },
+  { name: 'Illustrator', icon: '/tech-stack-images/illustrator-logo.webp', isImage: true }
 ];
 
 export const PROCESS_STEPS: ProcessStep[] = [

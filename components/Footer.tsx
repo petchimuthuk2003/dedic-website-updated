@@ -1,12 +1,15 @@
+'use client';
+
 
 import React from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { Facebook, Linkedin, Instagram, Mail, Phone, MapPin } from 'lucide-react';
 
 const Footer: React.FC = () => {
-  const location = useLocation();
+  const pathname = usePathname() || '';
 
-  if (location.pathname.includes('/play')) {
+  if (pathname.includes('/play')) {
     return null;
   }
 
@@ -16,7 +19,7 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-16 mb-10 md:mb-16">
           <div className="space-y-6 md:space-y-8">
             <div className="flex items-center gap-4">
-              <img src="/Public/dedic-logo-white.png" alt="Dedic Infotech" className="h-12" />
+              <img src="/dedic-logo-white.png" alt="Dedic Infotech" className="h-12" />
             </div>
             <p className="text-white/80 text-base leading-relaxed font-medium">
               We define the cutting edge. Partnering with Dedic Infotech means securing your future in an increasingly complex digital landscape.
@@ -40,11 +43,12 @@ const Footer: React.FC = () => {
           <div className="md:pl-8">
             <h4 className="text-[10px] md:text-xs font-black uppercase tracking-[0.4em] mb-6 md:mb-16 text-white">Pages</h4>
             <ul className="space-y-4 md:space-y-8 text-xs md:text-[13px] text-white/70 font-bold uppercase tracking-wider md:tracking-widest">
-              <li><Link to="/about" className="hover:text-white transition-colors">About Us</Link></li>
-              <li><Link to="/services" className="hover:text-white transition-colors">Services</Link></li>
-              <li><Link to="/courses" className="hover:text-white transition-colors">Courses</Link></li>
-              <li><Link to="/technologies" className="hover:text-white transition-colors">Technologies</Link></li>
-              <li><Link to="/contact" className="hover:text-white transition-colors">Contact</Link></li>
+              <li><Link href="/products" className="hover:text-white transition-colors">Products</Link></li>
+              <li><Link href="/about" className="hover:text-white transition-colors">About Us</Link></li>
+              <li><Link href="/services" className="hover:text-white transition-colors">Services</Link></li>
+              {/* <li><Link href="/courses" className="hover:text-white transition-colors">Courses</Link></li> */}
+              <li><Link href="/technologies" className="hover:text-white transition-colors">Technologies</Link></li>
+              <li><Link href="/contact" className="hover:text-white transition-colors">Contact</Link></li>
             </ul>
           </div>
 
@@ -70,8 +74,8 @@ const Footer: React.FC = () => {
         <div className="pt-8 border-t border-white/20 flex flex-col md:flex-row justify-between items-center gap-6 md:gap-8 text-white/60 text-[10px] md:text-[11px] font-black uppercase tracking-[0.4em] text-center md:text-left">
           <p className="leading-relaxed">© {new Date().getFullYear()} DEDIC INFOTECH (OPC) PVT LTD. ALL RIGHTS RESERVED.</p>
           <div className="flex gap-6 md:gap-16">
-            <Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
-            <Link to="/terms-of-service" className="hover:text-white transition-colors">Terms of Service</Link>
+            <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
+            <Link href="/terms-of-service" className="hover:text-white transition-colors">Terms of Service</Link>
           </div>
         </div>
       </div>
