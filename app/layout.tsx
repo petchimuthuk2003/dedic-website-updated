@@ -51,7 +51,13 @@ export const metadata: Metadata = {
       'Based in Tirunelveli. Websites, apps, and owned products for clients across India and the world.',
     images: ['/dedic-logo.png'],
   },
-  icons: { icon: '/favicon.webp' },
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/favicon.png', type: 'image/png', sizes: '32x32' },
+    ],
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+  },
   other: {
     'geo.region': 'IN-TN',
     'geo.placename': 'Tirunelveli',
