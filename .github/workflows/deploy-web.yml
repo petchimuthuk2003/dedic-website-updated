@@ -1,0 +1,22 @@
+# dedicinfotech.com — build in GitHub Actions, ship only the standalone build to the VPS.
+# Needs secrets VPS_HOST, VPS_USER, VPS_SSH_KEY and repo variable BUILD_ENV with the
+# NEXT_PUBLIC_* lines from .env.example (Supabase, Razorpay key id, EmailJS).
+name: Deploy web
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "courses-app/**"
+      - "**/*.md"
+  workflow_dispatch: {}
+
+jobs:
+  deploy:
+    uses: dedicinfotech-hub/deploy-workflows/.github/workflows/next-standalone.yml@main
+    with:
+      app: dedic-web
+      pm2_name: dedic-web
+      port: 3040
+      health_path: /
+    secrets: inherit
