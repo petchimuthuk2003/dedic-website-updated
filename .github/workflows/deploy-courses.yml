@@ -1,0 +1,32 @@
+# courses.dedicinfotech.com (courses-app/) — build in Actions, ship only the standalone build.
+# Needs secrets VPS_HOST, VPS_USER, VPS_SSH_KEY and repo variable COURSES_BUILD_ENV, e.g.
+#   NEXT_PUBLIC_APP_URL=https://courses.dedicinfotech.com
+#   NEXT_PUBLIC_MARKETING_URL=https://dedicinfotech.com
+#   NEXT_PUBLIC_RAZORPAY_KEY_ID=rzp_live_...
+name: Deploy courses
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "courses-app/**"
+      - ".github/workflows/deploy-courses.yml"
+  workflow_dispatch: {}
+
+jobs:
+  deploy:
+    uses: dedicinfotech-hub/deploy-workflows/.github/workflows/next-standalone.yml@main
+    with:
+      app: courses-web
+      pm2_name: courses-web
+      port: 3041
+      app_dir: courses-app
+      ecosystem_file: ecosystem.config.cjs
+      build_env_var: COURSES_BUILD_ENV
+      prisma: true
+      # This app has no migrations folder; it syncs the schema with db push.
+      # db push refuses changes that would drop data, so a risky schema change fails the deploy.
+      prisma_command: db push --skip-generate
+      prisma_version: "6.19.3"
+      health_path: /
+    secrets: inherit
