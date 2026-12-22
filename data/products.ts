@@ -30,6 +30,8 @@ export type ClientDeliverable = {
   description: string;
   url: string;
   image: string;
+  /** The client we built it for, when it differs from the site's own brand. */
+  client?: string;
 };
 
 export const SITE_URL = 'https://dedicinfotech.com';
@@ -261,6 +263,22 @@ export const CLIENT_DELIVERABLES: ClientDeliverable[] = [
       'B2B inquiry-to-quote platform we built for a client to streamline acquisition and cut manual sales effort.',
     url: 'http://customine.in/',
     image: '/customine.webp',
+  },
+  {
+    name: 'QuickSchool',
+    description:
+      'Cloud-based school management system for admissions, academics, fee collection, transport, and parent communication — built for Technosolve.',
+    url: 'https://quickschool.in',
+    image: '/products/quickschool.svg',
+    client: 'Technosolve',
+  },
+  {
+    name: 'QuickIDCards',
+    description:
+      'Website for smart ID cards and ID-based automation for schools and colleges — QR transport tracking, RFID attendance, and library barcodes — built for Technosolve.',
+    url: 'https://www.quickidcards.in/',
+    image: '/products/quickidcards.svg',
+    client: 'Technosolve',
   },
   {
     name: 'Beetle TechWorks',

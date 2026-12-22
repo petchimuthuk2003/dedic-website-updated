@@ -103,13 +103,15 @@ export default function ProductsPage() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={item.image}
+                    loading="lazy"
+                    decoding="async"
                     alt={item.name}
                     className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-700"
                   />
                 </div>
                 <div className="px-2 pb-2">
                   <p className="text-[11px] font-black uppercase tracking-[0.3em] text-slate-400 mb-2">
-                    Client delivery
+                    Client delivery{item.client ? ` · ${item.client}` : ''}
                   </p>
                   <div className="flex justify-between items-start mb-3 gap-4">
                     <h3 className="text-2xl font-bold text-app-slate leading-tight group-hover:text-tech-blue transition-colors">
