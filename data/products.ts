@@ -17,6 +17,8 @@ export type Product = {
   tech: string[];
   ctaUrl: string;
   ctaLabel: string;
+  /** Google Play listing, when the product has an Android app. */
+  playStoreUrl?: string;
   image: string;
   ogImage: string;
   seoTitle: string;
@@ -32,6 +34,8 @@ export type ClientDeliverable = {
   image: string;
   /** The client we built it for, when it differs from the site's own brand. */
   client?: string;
+  /** Google Play listing for the companion Android app. */
+  playStoreUrl?: string;
 };
 
 export const SITE_URL = 'https://dedicinfotech.com';
@@ -52,10 +56,11 @@ export const PRODUCTS: Product[] = [
       'WhatsApp quote requests in minutes',
       'Digital onboarding for vendors',
       'Lead and inquiry workflows built for Tamil Nadu',
-      'Mobile-friendly booking experience',
+      'Android app on Google Play',
     ],
     tech: ['React', 'Node.js', 'SQL', 'WhatsApp integrations'],
     ctaUrl: 'https://bookmyfestive.com/',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.dedicinfotech.bookmyfestivemobile',
     ctaLabel: 'Open BookMyFestive',
     image: '/bookmyfestive.webp',
     ogImage: '/bookmyfestive.webp',
@@ -275,10 +280,11 @@ export const CLIENT_DELIVERABLES: ClientDeliverable[] = [
   {
     name: 'QuickIDCards',
     description:
-      'Website for smart ID cards and ID-based automation for schools and colleges — QR transport tracking, RFID attendance, and library barcodes — built for Technosolve.',
+      'Website and Android app for smart ID cards and ID-based automation for schools and colleges — QR transport tracking, RFID attendance, and library barcodes — built for Technosolve.',
     url: 'https://www.quickidcards.in/',
     image: '/products/quickidcards.svg',
     client: 'Technosolve',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.quickidcards.quickidapp',
   },
   {
     name: 'Beetle TechWorks',

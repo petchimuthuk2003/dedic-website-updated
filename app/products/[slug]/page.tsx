@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowRight, ArrowUpRight, CheckCircle2 } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, CheckCircle2, Smartphone } from 'lucide-react';
 import { getAllProductSlugs, getProduct } from '@/data/products';
 import { breadcrumbJsonLd, buildPageMetadata, productJsonLd } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
@@ -73,6 +73,16 @@ export default async function ProductDetailPage({ params }: Props) {
               >
                 {product.ctaLabel} <ArrowUpRight size={18} />
               </a>
+              {product.playStoreUrl && (
+                <a
+                  href={product.playStoreUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-app-slate hover:bg-black text-white font-black rounded-2xl transition-all text-sm uppercase tracking-widest"
+                >
+                  <Smartphone size={18} /> Get it on Google Play
+                </a>
+              )}
               <Link
                 href="/contact"
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white border border-slate-200 text-app-slate hover:bg-slate-50 font-black rounded-2xl transition-all text-sm uppercase tracking-widest"
@@ -167,6 +177,16 @@ export default async function ProductDetailPage({ params }: Props) {
             >
               {product.ctaLabel}
             </a>
+            {product.playStoreUrl && (
+              <a
+                href={product.playStoreUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-app-slate hover:bg-black text-white font-black rounded-2xl transition-all text-sm uppercase tracking-widest"
+              >
+                <Smartphone size={18} /> Get it on Google Play
+              </a>
+            )}
             <Link
               href="/products"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white border border-slate-200 font-black rounded-2xl text-sm uppercase tracking-widest text-app-slate"

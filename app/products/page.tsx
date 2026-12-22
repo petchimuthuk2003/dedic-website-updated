@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowUpRight, ExternalLink } from 'lucide-react';
+import { ArrowUpRight, ExternalLink, Smartphone } from 'lucide-react';
 import { CLIENT_DELIVERABLES, PRODUCTS } from '@/data/products';
 import { buildPageMetadata, breadcrumbJsonLd } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
@@ -72,6 +72,11 @@ export default function ProductsPage() {
                   </span>
                 </div>
                 <p className="text-slate-500 text-sm leading-relaxed">{product.description}</p>
+                {product.playStoreUrl && (
+                  <p className="mt-4 inline-flex items-center gap-2 text-xs font-black uppercase tracking-widest text-slate-500">
+                    <Smartphone size={14} /> Web + Android app
+                  </p>
+                )}
               </div>
             </Link>
           ))}
@@ -83,20 +88,17 @@ export default function ProductsPage() {
               Client work
             </p>
             <h2 className="text-3xl md:text-5xl font-extrabold text-app-slate tracking-tighter mb-4">
-              Websites we delivered
+              Websites and apps we delivered
             </h2>
             <p className="text-lg text-slate-500 max-w-2xl mx-auto font-light leading-relaxed">
-              Selected platforms and sites we built for clients — not Dedic-owned products.
+              Selected platforms, sites, and mobile apps we built for clients — not Dedic-owned products.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {CLIENT_DELIVERABLES.map((item) => (
-              <a
+              <div
                 key={item.name}
-                href={item.url}
-                target="_blank"
-                rel="noopener noreferrer"
                 className="group relative bg-white rounded-3xl p-4 transition-all duration-500 hover:shadow-2xl hover:shadow-tech-blue/10 border border-slate-100 hover:border-tech-blue/30 overflow-hidden flex flex-col"
               >
                 <div className="relative h-52 w-full rounded-2xl overflow-hidden mb-6 bg-slate-100">
@@ -115,15 +117,28 @@ export default function ProductsPage() {
                   </p>
                   <div className="flex justify-between items-start mb-3 gap-4">
                     <h3 className="text-2xl font-bold text-app-slate leading-tight group-hover:text-tech-blue transition-colors">
-                      {item.name}
+                      {/* Stretched link: the whole card opens the site; the Play button sits above it. */}
+                      <a href={item.url} target="_blank" rel="noopener noreferrer" className="after:absolute after:inset-0">
+                        {item.name}
+                      </a>
                     </h3>
                     <span className="p-2 rounded-full bg-slate-50 text-slate-400 group-hover:bg-tech-blue group-hover:text-white transition-all duration-300 shrink-0">
                       <ExternalLink size={18} />
                     </span>
                   </div>
                   <p className="text-slate-500 text-sm leading-relaxed">{item.description}</p>
+                  {item.playStoreUrl && (
+                    <a
+                      href={item.playStoreUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="relative z-10 mt-4 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-app-slate hover:bg-black text-white text-xs font-black uppercase tracking-widest transition-colors"
+                    >
+                      <Smartphone size={14} /> Android app on Google Play
+                    </a>
+                  )}
                 </div>
-              </a>
+              </div>
             ))}
           </div>
         </section>

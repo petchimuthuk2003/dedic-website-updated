@@ -136,7 +136,8 @@ export function productJsonLd(product: Product) {
     description: product.seoDescription,
     url: absoluteUrl(`/products/${product.slug}`),
     image: absoluteUrl(`/og/${product.slug}`),
-    operatingSystem: 'Web',
+    operatingSystem: product.playStoreUrl ? 'Web, Android' : 'Web',
+    ...(product.playStoreUrl ? { installUrl: product.playStoreUrl, sameAs: [product.ctaUrl, product.playStoreUrl] } : {}),
     offers: {
       '@type': 'Offer',
       url: product.ctaUrl,
