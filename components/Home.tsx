@@ -6,6 +6,7 @@ import Services from './Services';
 import Testimonials from './Testimonials';
 import Process from './Process';
 import ProductsStrip from './ProductsStrip';
+import PromoVideo from './PromoVideo';
 import LocalSeoSection from './LocalSeoSection';
 import { TECH_STACK } from '../constants';
 
@@ -38,6 +39,8 @@ const Home: React.FC = () => {
             <Services />
 
             <ProductsStrip />
+
+            <PromoVideo withJsonLd className="bg-app-bg" />
 
             <LocalSeoSection />
 

@@ -4,6 +4,7 @@ import { ArrowUpRight, ExternalLink, Smartphone } from 'lucide-react';
 import { CLIENT_DELIVERABLES, PRODUCTS } from '@/data/products';
 import { buildPageMetadata, breadcrumbJsonLd } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
+import PromoVideo from '@/components/PromoVideo';
 
 export const metadata: Metadata = buildPageMetadata({
   title: 'Products — BookMyFestive, DFlow, DDesk, DSitesAI & Mugavaree',
@@ -81,6 +82,8 @@ export default function ProductsPage() {
             </Link>
           ))}
         </div>
+
+        <PromoVideo heading="See all five in under a minute" className="!pb-0 mt-8" />
 
         <section className="mt-24">
           <div className="text-center mb-12">
