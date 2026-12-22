@@ -6,9 +6,9 @@ import { buildPageMetadata, breadcrumbJsonLd } from '@/lib/seo';
 import JsonLd from '@/components/JsonLd';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Products — BookMyFestive, DFlow, DDesk & DSitesAI',
+  title: 'Products — BookMyFestive, DFlow, DDesk, DSitesAI & Mugavaree',
   description:
-    'Dedic Infotech owned products: BookMyFestive, DFlow, DDesk, and DSitesAI — plus selected client websites we delivered.',
+    'Dedic Infotech owned products: BookMyFestive, DFlow, DDesk, DSitesAI, and Mugavaree — plus selected client websites we delivered.',
   path: '/products',
   keywords: [
     'Dedic Infotech products',
@@ -16,6 +16,7 @@ export const metadata: Metadata = buildPageMetadata({
     'DFlow',
     'DDesk',
     'DSitesAI',
+    'Mugavaree',
   ],
 });
 
@@ -38,7 +39,7 @@ export default function ProductsPage() {
             What we build
           </h1>
           <p className="text-xl text-slate-500 max-w-2xl mx-auto font-light leading-relaxed">
-            Our products — BookMyFestive, DFlow, DDesk, and DSitesAI — engineered and owned by Dedic
+            Our products — BookMyFestive, DFlow, DDesk, DSitesAI, and Mugavaree — engineered and owned by Dedic
             Infotech.
           </p>
         </div>

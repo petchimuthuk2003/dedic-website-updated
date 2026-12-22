@@ -15,7 +15,7 @@ export default function ProductsStrip() {
               Platforms we own and ship
             </h2>
             <p className="text-slate-500 mt-4 font-medium leading-relaxed">
-              BookMyFestive, DFlow, DDesk, and DSitesAI — Dedic Infotech products, not client
+              BookMyFestive, DFlow, DDesk, DSitesAI, and Mugavaree — Dedic Infotech products, not client
               projects.
             </p>
           </div>

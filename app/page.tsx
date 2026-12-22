@@ -5,7 +5,7 @@ import { buildPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = buildPageMetadata({
   title: 'Dedic Infotech | Software Company in Tirunelveli',
   description:
-    'Dedic Infotech is based in Tirunelveli and builds websites, apps, and products — BookMyFestive, DFlow, DDesk, and DSitesAI — for clients across India and worldwide.',
+    'Dedic Infotech is based in Tirunelveli and builds websites, apps, and products — BookMyFestive, DFlow, DDesk, DSitesAI, and Mugavaree — for clients across India and worldwide.',
   path: '/',
   keywords: [
     'Dedic Infotech',

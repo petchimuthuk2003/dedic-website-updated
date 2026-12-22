@@ -11,7 +11,7 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'dsitesai.com' },
       { protocol: 'https', hostname: 'beetletechworks.com' },
       { protocol: 'https', hostname: 'www.chettinadcreations.com' },
-      { protocol: 'https', hostname: 'dedicinfotech.tech' },
+      { protocol: 'https', hostname: 'ddeskai.com' },
       { protocol: 'https', hostname: 'dflow.dsitesai.com' },
     ],
   },

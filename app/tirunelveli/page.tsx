@@ -29,7 +29,7 @@ const services = [
   'Custom software for billing, inventory, and operations',
   'Mobile apps for iOS and Android',
   'SEO and lead-generation websites',
-  'Our products: BookMyFestive, DFlow, DDesk, DSitesAI',
+  'Our products: BookMyFestive, DFlow, DDesk, DSitesAI, Mugavaree',
   'Cloud hosting, domain, and ongoing support — remote or on-site',
 ];
 

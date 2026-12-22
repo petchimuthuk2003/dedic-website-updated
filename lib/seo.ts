@@ -181,4 +181,5 @@ export const DEFAULT_LOCAL_KEYWORDS = [
   'DFlow',
   'DDesk',
   'DSitesAI',
+  'Mugavaree',
 ];

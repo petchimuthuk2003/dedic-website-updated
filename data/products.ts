@@ -84,7 +84,7 @@ export const PRODUCTS: Product[] = [
       'Dashboard, docs, pricing, and analytics',
     ],
     tech: ['Next.js', 'NestJS', 'PostgreSQL', 'Redis', 'Turbo monorepo'],
-    ctaUrl: 'https://dedicinfotech.tech',
+    ctaUrl: 'https://ddeskai.com',
     ctaLabel: 'Open DDesk',
     image: '/products/ddesk.svg',
     ogImage: '/products/ddesk.svg',
@@ -226,6 +226,31 @@ export const PRODUCTS: Product[] = [
       },
     ],
   },
+  {
+    slug: 'mugavaree',
+    name: 'Mugavaree',
+    tagline: 'Connect tech startups with creators',
+    description:
+      'Matches tech startups with creators for product reviews, launch briefs, and bilingual Tamil–English introductions.',
+    longDescription:
+      'Mugavaree (முகவரி, also Mugavari) is Dedic Infotech’s startup–creator platform. Startups list their product and get matched with creators for reviews, launch briefs, and bilingual introductions in Tamil and English, while creators find products worth covering.',
+    category: 'Platform',
+    features: [
+      'Startup and creator matching',
+      'Product reviews and launch briefs',
+      'Bilingual Tamil and English introductions',
+      'Startup listings and creator sign-up',
+    ],
+    tech: ['Next.js', 'React', 'Node.js'],
+    ctaUrl: 'https://mugavaree.com/en',
+    ctaLabel: 'Open Mugavaree',
+    image: '/products/mugavaree.svg',
+    ogImage: '/products/mugavaree.svg',
+    seoTitle: 'Mugavaree — Connect Startups with Creators | Dedic Infotech',
+    seoDescription:
+      'Mugavaree matches tech startups with creators for product reviews, launch briefs, and bilingual Tamil–English introductions — a Dedic Infotech product.',
+    keywords: ['Mugavaree', 'Mugavari', 'முகவரி', 'startup creator platform', 'product launch creators Tamil'],
+  },
 ];
 
 /** Client websites and platforms we delivered (not Dedic-owned products) */
@@ -236,13 +261,6 @@ export const CLIENT_DELIVERABLES: ClientDeliverable[] = [
       'B2B inquiry-to-quote platform we built for a client to streamline acquisition and cut manual sales effort.',
     url: 'http://customine.in/',
     image: '/customine.webp',
-  },
-  {
-    name: 'Mugavaree',
-    description:
-      'Bilingual creator–startup launch platform we engineered for product introductions in Tamil and English.',
-    url: 'https://mugavaree.com/en',
-    image: '/products/mugavaree.svg',
   },
   {
     name: 'Beetle TechWorks',
