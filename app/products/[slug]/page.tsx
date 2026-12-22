@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: product.seoTitle,
     description: product.seoDescription,
     path: `/products/${product.slug}`,
-    image: product.ogImage,
+    image: `/og/${product.slug}`,
     keywords: product.keywords,
   });
 }
@@ -137,7 +137,7 @@ export default async function ProductDetailPage({ params }: Props) {
                   className="rounded-3xl overflow-hidden border border-slate-100 bg-white hover:shadow-xl hover:shadow-tech-blue/10 transition-all"
                 >
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={design.image} alt={design.name} className="w-full h-44 object-cover" />
+                  <img src={design.image} loading="lazy" decoding="async" alt={design.name} className="w-full h-44 object-cover" />
                   <div className="p-5">
                     <p className="text-[11px] font-black uppercase tracking-[0.3em] text-tech-blue mb-2">
                       {design.niche}

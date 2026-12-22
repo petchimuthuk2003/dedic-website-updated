@@ -3,6 +3,7 @@ import path from 'path';
 
 const nextConfig: NextConfig = {
   outputFileTracingRoot: path.join(__dirname),
+  poweredByHeader: false,
   images: {
     formats: ['image/avif', 'image/webp'],
     remotePatterns: [
@@ -14,9 +15,30 @@ const nextConfig: NextConfig = {
       { protocol: 'https', hostname: 'dflow.dsitesai.com' },
     ],
   },
+  async headers() {
+    return [
+      {
+        source: '/:path*',
+        headers: [
+          { key: 'Strict-Transport-Security', value: 'max-age=31536000; includeSubDomains' },
+          { key: 'X-Content-Type-Options', value: 'nosniff' },
+          { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+          { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
+        ],
+      },
+    ];
+  },
   async redirects() {
     const courses = 'https://courses.dedicinfotech.com';
     return [
+      // www.dedicinfotech.com served a duplicate copy of the site; send it to the apex.
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'www.dedicinfotech.com' }],
+        destination: 'https://dedicinfotech.com/:path*',
+        permanent: true,
+      },
       {
         source: '/portfolio',
         destination: '/products',

@@ -23,7 +23,7 @@ const Home: React.FC = () => {
                             <div className="flex items-center gap-4 md:gap-8 animate-[scroll_5s_linear_infinite] md:animate-[scroll_8s_linear_infinite] whitespace-nowrap">
                                 {[...TECH_STACK, ...TECH_STACK, ...TECH_STACK].map((tech, i) => (
                                     <div key={i} className="flex items-center gap-2 md:gap-4 group cursor-default transition-all duration-300 hover:scale-110 flex-shrink-0 bg-white border border-slate-200 rounded-lg md:rounded-xl px-4 py-1.5 md:px-6 md:py-2 shadow-sm">
-                                        <img src={tech.icon} alt={tech.name} className="w-6 h-6 md:w-10 md:h-10 object-contain" />
+                                        <img src={tech.icon} loading="lazy" decoding="async" alt={tech.name} className="w-6 h-6 md:w-10 md:h-10 object-contain" />
                                         <span className="text-[10px] md:text-xs font-bold text-slate-900 tracking-[0.1em] uppercase">
                                             {tech.name}
                                         </span>
@@ -109,7 +109,7 @@ const Home: React.FC = () => {
                         <div className="relative order-first lg:order-none mb-8 md:mb-12 lg:mb-0">
                             <div className="relative z-10 animate-float">
                                 <img
-                                    src="/man-image.png"
+                                    src="/man-image.webp" loading="lazy" decoding="async"
                                     alt="Why Dedic"
                                     className="w-full max-w-sm mx-auto object-contain drop-shadow-2xl"
                                 />

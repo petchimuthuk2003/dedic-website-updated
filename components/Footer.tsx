@@ -19,7 +19,7 @@ const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-16 mb-10 md:mb-16">
           <div className="space-y-6 md:space-y-8">
             <div className="flex items-center gap-4">
-              <img src="/dedic-logo-white.png" alt="Dedic Infotech" className="h-12" />
+              <img src="/dedic-logo-white.png" loading="lazy" decoding="async" alt="Dedic Infotech" className="h-12" />
             </div>
             <p className="text-white/80 text-base leading-relaxed font-medium">
               We define the cutting edge. Partnering with Dedic Infotech means securing your future in an increasingly complex digital landscape.

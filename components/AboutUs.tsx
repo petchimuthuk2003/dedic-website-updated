@@ -101,7 +101,7 @@ const AboutUs: React.FC = () => {
                                 <div className="relative rounded-3xl overflow-hidden glass-panel p-12 border-slate-200">
                                     <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(37,99,235,0.08),transparent_70%)]"></div>
                                     <img
-                                        src="/man-image.png"
+                                        src="/man-image.webp" loading="lazy" decoding="async"
                                         alt="Who We Are"
                                         className="w-full object-contain relative z-10"
                                     />

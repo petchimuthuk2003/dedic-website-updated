@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/technologies',
     '/contact',
     '/get-free-website-design',
+    '/internships',
     '/privacy-policy',
     '/terms-of-service',
   ];

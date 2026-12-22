@@ -4,7 +4,7 @@ import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildPageMetadata({
   title: 'Privacy Policy',
-  description: 'Privacy policy for Dedic Infotech.',
+  description: 'How Dedic Infotech collects, uses and protects your personal information across our website, products and services.',
   path: '/privacy-policy',
 });
 

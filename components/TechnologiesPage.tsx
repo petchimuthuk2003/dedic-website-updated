@@ -40,7 +40,7 @@ const TechnologiesPage: React.FC = () => {
                                     className="glass-panel p-8 rounded-[2rem] hover:shadow-2xl hover:scale-105 transition-all duration-500 group border-slate-200 flex flex-col items-center justify-center gap-6"
                                 >
                                     <div className="w-20 h-20 bg-tech-blue/5 rounded-2xl flex items-center justify-center group-hover:bg-tech-blue/10 transition-colors">
-                                        <img src={tech.icon} alt={tech.name} className="w-12 h-12 object-contain" />
+                                        <img src={tech.icon} loading="lazy" decoding="async" alt={tech.name} className="w-12 h-12 object-contain" />
                                     </div>
                                     <h3 className="text-xl font-bold text-app-slate text-center group-hover:text-tech-blue transition-colors">
                                         {tech.name}

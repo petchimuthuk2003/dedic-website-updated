@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { SITE_URL, type Product } from '@/data/products';
 import { LOCAL, LOCAL_FAQS } from '@/data/local';
 
-export const DEFAULT_OG = `${SITE_URL}/dedic-logo.png`;
+export const DEFAULT_OG = `${SITE_URL}/og/default`;
 
 export function absoluteUrl(path = '/'): string {
   if (path.startsWith('http')) return path;
@@ -42,7 +42,7 @@ export function buildPageMetadata({
       siteName: 'Dedic Infotech',
       type: 'website',
       locale: 'en_IN',
-      images: [{ url: ogImage, alt: title }],
+      images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
     },
     twitter: {
       card: 'summary_large_image',
@@ -135,7 +135,7 @@ export function productJsonLd(product: Product) {
     applicationCategory: product.category,
     description: product.seoDescription,
     url: absoluteUrl(`/products/${product.slug}`),
-    image: absoluteUrl(product.ogImage),
+    image: absoluteUrl(`/og/${product.slug}`),
     operatingSystem: 'Web',
     offers: {
       '@type': 'Offer',

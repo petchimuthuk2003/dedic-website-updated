@@ -42,14 +42,14 @@ export const metadata: Metadata = {
     siteName: 'Dedic Infotech',
     type: 'website',
     locale: 'en_IN',
-    images: [{ url: '/dedic-logo.png', alt: 'Dedic Infotech Tirunelveli' }],
+    images: [{ url: '/og/default', width: 1200, height: 630, alt: 'Dedic Infotech Tirunelveli' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Dedic Infotech | Software Company in Tirunelveli',
     description:
       'Based in Tirunelveli. Websites, apps, and owned products for clients across India and the world.',
-    images: ['/dedic-logo.png'],
+    images: ['/og/default'],
   },
   icons: {
     icon: [

@@ -3,8 +3,9 @@ import InternshipsPage from '@/components/InternshipsPage';
 import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildPageMetadata({
-  title: 'Internships',
-  description: 'Internship programs with Dedic Infotech.',
+  title: 'Internships in Tirunelveli — Web, App & UI/UX | Dedic Infotech',
+  description:
+    'Hands-on internships at Dedic Infotech, Tirunelveli: build real-world skills in web development, mobile apps and UI/UX design.',
   path: '/internships',
 });
 

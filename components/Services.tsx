@@ -43,7 +43,7 @@ const Services: React.FC = () => {
               >
                 <div className={`relative w-full h-full transition-transform duration-700 ${isHovered ? '[transform:rotateY(180deg)]' : ''}`} style={{ transformStyle: 'preserve-3d' }}>
                   <div className="absolute inset-0 p-6 rounded-3xl bg-white border border-slate-200 flex flex-col justify-between" style={{ backfaceVisibility: 'hidden' }}>
-                    <img src={serviceImages[service.id]} alt={service.title} className="absolute inset-0 w-full h-full object-cover rounded-3xl" />
+                    <img src={serviceImages[service.id]} loading="lazy" decoding="async" alt={service.title} className="absolute inset-0 w-full h-full object-cover rounded-3xl" />
                     <div className="relative z-10 mt-auto text-center">
                       <h4 className="text-2xl font-bold text-white drop-shadow-[0_8px_16px_rgba(0,0,0,1)] [text-shadow:_3px_3px_12px_rgb(0_0_0),_0_0_20px_rgb(0_0_0)]">{service.title}</h4>
                     </div>

@@ -4,7 +4,7 @@ import { buildPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = buildPageMetadata({
   title: 'Terms of Service',
-  description: 'Terms of service for Dedic Infotech.',
+  description: 'Terms that govern use of the Dedic Infotech website, products and services, including payments, intellectual property and liability.',
   path: '/terms-of-service',
 });
 
